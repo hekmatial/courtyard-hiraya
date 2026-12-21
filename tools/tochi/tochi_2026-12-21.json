@@ -1,0 +1,2756 @@
+{
+ "date": "2026-12-21",
+ "note": "stage: 1〜6=最初に外れた基準, near=惜しい, cand2=要確認, dup=重複, unk=未確認",
+ "rows": [
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_77604043/",
+   "addr": "君津市箕輪",
+   "price_man": 190.0,
+   "area_m2": 242.65,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "建築条件付き"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_21375037/",
+   "addr": "君津市平山",
+   "price_man": 150.0,
+   "area_m2": 505.78,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_20736128/",
+   "addr": "君津市二入",
+   "price_man": 150.0,
+   "area_m2": 4154.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_78710959/",
+   "addr": "君津市高水[管理No.A2759]",
+   "price_man": 200.0,
+   "area_m2": 2112.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_78710934/",
+   "addr": "君津市上521-3",
+   "price_man": 262.0,
+   "area_m2": 433.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_78962663/",
+   "addr": "君津市久留里市場",
+   "price_man": 280.0,
+   "area_m2": 318.96,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "形が合わない（12/16の判定）。久留里は2026年9月の台風25号の被災地区でもある"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_74672796/",
+   "addr": "君津市大野台",
+   "price_man": 290.0,
+   "area_m2": 416.5,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "水が井戸（水道ではない）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_78311965/",
+   "addr": "君津市北子安933",
+   "price_man": 350.0,
+   "area_m2": 776.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_22296625/",
+   "addr": "君津市宮下２",
+   "price_man": 380.0,
+   "area_m2": 262.37,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "広さ不足（262.37㎡、目安290㎡未満）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_21639468/",
+   "addr": "君津市東粟倉",
+   "price_man": 400.0,
+   "area_m2": 1240.0,
+   "chimoku": "雑種地",
+   "stage": "6",
+   "reason": "水道の記載がない（高台の雑種地1,240㎡）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kimitsu/nc_22190712/",
+   "addr": "君津市根本",
+   "price_man": 440.0,
+   "area_m2": 290.9,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_78710936/",
+   "addr": "富津市梨沢2140外9筆",
+   "price_man": 87.0,
+   "area_m2": 2891.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_79171846/",
+   "addr": "富津市亀田353番10",
+   "price_man": 200.0,
+   "area_m2": 302.19,
+   "chimoku": "宅地",
+   "stage": "near",
+   "reason": "敷地が45°振れていて、家を約40°振ったときだけ余裕ゼロでぴったり入る（12/16の判定と同じ）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_20662605/",
+   "addr": "富津市佐貫",
+   "price_man": 200.0,
+   "area_m2": 340.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が畑。側溝は道路の向こう側だけで、敷地が道路より高い"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_22314860/",
+   "addr": "富津市大堀",
+   "price_man": 250.0,
+   "area_m2": 241.3,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_78710937/",
+   "addr": "富津市桜井551",
+   "price_man": 295.0,
+   "area_m2": 1956.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_21614338/",
+   "addr": "富津市不入斗-",
+   "price_man": 342.0,
+   "area_m2": 1889.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_21614339/",
+   "addr": "富津市数馬-",
+   "price_man": 344.0,
+   "area_m2": 1424.0,
+   "chimoku": "雑種地",
+   "stage": "6",
+   "reason": "水道の記載がない（山に囲まれた雑種地1,424㎡）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_78835672/",
+   "addr": "富津市相川673外9筆",
+   "price_man": 344.0,
+   "area_m2": 9999.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_78710939/",
+   "addr": "富津市相川353-5外2筆",
+   "price_man": 347.0,
+   "area_m2": 2875.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_21380418/",
+   "addr": "富津市富津",
+   "price_man": 360.0,
+   "area_m2": 328.13,
+   "chimoku": "宅地",
+   "stage": "3",
+   "reason": "高潮で0.5〜1m浸水する区域（富津港の近く）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_21440127/",
+   "addr": "富津市篠部",
+   "price_man": 380.0,
+   "area_m2": 320.66,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_78710940/",
+   "addr": "富津市志駒380.381",
+   "price_man": 381.0,
+   "area_m2": 842.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_21614340/",
+   "addr": "富津市数馬-",
+   "price_man": 388.0,
+   "area_m2": 624.0,
+   "chimoku": "原野",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_78710941/",
+   "addr": "富津市相川714-1外3筆",
+   "price_man": 408.0,
+   "area_m2": 3377.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_78835671/",
+   "addr": "富津市佐貫[管理No.3691]",
+   "price_man": 480.0,
+   "area_m2": 1053.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_78539995/",
+   "addr": "富津市下飯野",
+   "price_man": 480.0,
+   "area_m2": 424.24,
+   "chimoku": "宅地",
+   "stage": "near",
+   "reason": "前面が歩道で水道引込に約100万円、歩道より低く土入れが要る、市街化調整区域（工務店さんの話 12/19）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_futtsu/nc_22237346/",
+   "addr": "富津市佐貫",
+   "price_man": 490.0,
+   "area_m2": 349.44,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_minamiboso/nc_78832708/",
+   "addr": "南房総市合戸",
+   "price_man": 50.0,
+   "area_m2": 661.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_minamiboso/nc_78710946/",
+   "addr": "南房総市合戸1006他",
+   "price_man": 250.0,
+   "area_m2": 4329.91,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kisarazu/nc_22258628/",
+   "addr": "木更津市真里谷",
+   "price_man": 150.0,
+   "area_m2": 684.53,
+   "chimoku": "原野",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kisarazu/nc_79230663/",
+   "addr": "木更津市真里谷",
+   "price_man": 330.0,
+   "area_m2": 475.18,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "水が井戸（水道ではない）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_kisarazu/nc_78507129/",
+   "addr": "木更津市下郡1772-6",
+   "price_man": 390.0,
+   "area_m2": 245.12,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_sodegaura/nc_22138629/",
+   "addr": "袖ケ浦市久保田",
+   "price_man": 280.0,
+   "area_m2": 673.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_tateyama/nc_78710948/",
+   "addr": "館山市佐野583-119",
+   "price_man": 281.0,
+   "area_m2": 310.0,
+   "chimoku": "山林",
+   "stage": "2",
+   "reason": "どの向きでも家が入らない"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_tateyama/nc_78749222/",
+   "addr": "館山市洲宮",
+   "price_man": 300.0,
+   "area_m2": 338.0,
+   "chimoku": "その他",
+   "stage": "2",
+   "reason": "幅が約11mで家が入らない。地目は原野"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_tateyama/nc_21606901/",
+   "addr": "館山市沼A",
+   "price_man": 304.0,
+   "area_m2": 502.75,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "道路より約2m高い斜面。設備の記載なし"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_tateyama/nc_20805203/",
+   "addr": "館山市竹原",
+   "price_man": 427.0,
+   "area_m2": 1699.25,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_tateyama/nc_78710949/",
+   "addr": "館山市犬石1678-161",
+   "price_man": 445.0,
+   "area_m2": 368.55,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "水が井戸（水道ではない）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_tateyama/nc_78710950/",
+   "addr": "館山市佐野892",
+   "price_man": 495.0,
+   "area_m2": 1936.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_chibashimidori/nc_21300489/",
+   "addr": "千葉市緑区土気町1379-8 1379-17",
+   "price_man": 100.0,
+   "area_m2": 274.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "建築条件付き"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_chibashimidori/nc_21328385/",
+   "addr": "千葉市緑区土気町",
+   "price_man": 160.0,
+   "area_m2": 290.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "SUUMO",
+   "url": "https://suumo.jp/tochi/chiba/sc_chibashimidori/nc_22458880/",
+   "addr": "千葉市緑区東山科町",
+   "price_man": 200.0,
+   "area_m2": 360.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192997/",
+   "addr": "君津市上",
+   "price_man": 262.0,
+   "area_m2": 433.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192972/",
+   "addr": "君津市高水",
+   "price_man": 200.0,
+   "area_m2": 2112.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0025399348/",
+   "addr": "富津市数馬",
+   "price_man": 344.0,
+   "area_m2": 1424.0,
+   "chimoku": "雑種地",
+   "stage": "dup",
+   "reason": "SUUMOの富津市数馬と同じ土地"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0025399347/",
+   "addr": "富津市不入斗",
+   "price_man": 342.0,
+   "area_m2": 1889.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192990/",
+   "addr": "富津市相川",
+   "price_man": 408.0,
+   "area_m2": 3377.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192995/",
+   "addr": "富津市梨沢",
+   "price_man": 87.0,
+   "area_m2": 2891.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192991/",
+   "addr": "富津市志駒",
+   "price_man": 381.0,
+   "area_m2": 842.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192992/",
+   "addr": "富津市相川",
+   "price_man": 347.0,
+   "area_m2": 2875.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192993/",
+   "addr": "富津市相川",
+   "price_man": 344.0,
+   "area_m2": 11511.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192994/",
+   "addr": "富津市桜井",
+   "price_man": 295.0,
+   "area_m2": 1956.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024881360/",
+   "addr": "富津市上飯野",
+   "price_man": 80.0,
+   "area_m2": 1038.0,
+   "chimoku": "畑",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192985/",
+   "addr": "南房総市合戸",
+   "price_man": 250.0,
+   "area_m2": 4329.91,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024688995/",
+   "addr": "南房総市荒川",
+   "price_man": 200.0,
+   "area_m2": 3385.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0021045164/",
+   "addr": "南房総市和田町海発",
+   "price_man": 300.0,
+   "area_m2": 893.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0025479913/",
+   "addr": "南房総市白浜町乙浜",
+   "price_man": 480.0,
+   "area_m2": 251.23,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "広さ不足（251.23㎡、目安290㎡未満）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0022845424/",
+   "addr": "南房総市千倉町平磯",
+   "price_man": 480.0,
+   "area_m2": 522.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024349271/",
+   "addr": "木更津市牛袋",
+   "price_man": 390.0,
+   "area_m2": 515.7,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0025155963/",
+   "addr": "館山市佐野",
+   "price_man": 350.0,
+   "area_m2": 258.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0025155966/",
+   "addr": "館山市安東",
+   "price_man": 299.0,
+   "area_m2": 989.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0025399343/",
+   "addr": "館山市沼",
+   "price_man": 304.0,
+   "area_m2": 502.75,
+   "chimoku": "宅地",
+   "stage": "dup",
+   "reason": "SUUMOの館山市沼Aと同じ土地"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192981/",
+   "addr": "館山市佐野",
+   "price_man": 495.0,
+   "area_m2": 1936.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192983/",
+   "addr": "館山市佐野",
+   "price_man": 281.0,
+   "area_m2": 310.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024192982/",
+   "addr": "館山市犬石",
+   "price_man": 445.0,
+   "area_m2": 368.55,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "水が井戸（水道ではない）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024118956/",
+   "addr": "館山市洲宮",
+   "price_man": 300.0,
+   "area_m2": 338.0,
+   "chimoku": "その他",
+   "stage": "dup",
+   "reason": "SUUMOの館山市洲宮と同じ土地"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0024349587/",
+   "addr": "館山市長須賀",
+   "price_man": 490.0,
+   "area_m2": 274.38,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "Yahoo!不動産",
+   "url": "https://realestate.yahoo.co.jp/land/detail_corp/b0025236270/",
+   "addr": "千葉市緑区土気町",
+   "price_man": 160.0,
+   "area_m2": 290.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1553560000148?ex=1",
+   "addr": "千葉市若葉区坂月町",
+   "price_man": 198.0,
+   "area_m2": 419.0,
+   "chimoku": "畑",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1pjy7g",
+   "addr": "千葉市緑区1209-3",
+   "price_man": 250.0,
+   "area_m2": 491.8,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "市街化調整区域（千葉市緑区平川町）で栗の木が多い"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1942ec",
+   "addr": "（所在地の記載なし）",
+   "price_man": 350.0,
+   "area_m2": 1378.5,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "原野で建築不可"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-11zl4t",
+   "addr": "（所在地の記載なし）",
+   "price_man": 180.0,
+   "area_m2": 409.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "千葉市若葉区。地目・水道・接道の記載がない"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-10jcp9",
+   "addr": "千葉市誉田町",
+   "price_man": 388.0,
+   "area_m2": 258.0,
+   "chimoku": "",
+   "stage": "2",
+   "reason": "広さ不足（258㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-l1q2z",
+   "addr": "（所在地の記載なし）",
+   "price_man": 300.0,
+   "area_m2": 661.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "エリア外（茨城県の太陽光発電用地）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000218?ex=1",
+   "addr": "館山市佐野892",
+   "price_man": 495.0,
+   "area_m2": 1936.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000253?ex=1",
+   "addr": "館山市沼A",
+   "price_man": 304.0,
+   "area_m2": 502.8,
+   "chimoku": "宅地",
+   "stage": "dup",
+   "reason": "SUUMOの館山市沼Aと同じ土地"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000223?ex=1",
+   "addr": "館山市犬石1678-161",
+   "price_man": 445.0,
+   "area_m2": 368.6,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "水道の記載がない（東拓建設の別荘地）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000224?ex=1",
+   "addr": "館山市佐野583-119",
+   "price_man": 281.0,
+   "area_m2": 310.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1q1zp7",
+   "addr": "館山市沼A",
+   "price_man": 304.0,
+   "area_m2": 502.8,
+   "chimoku": "宅地",
+   "stage": "dup",
+   "reason": "SUUMOの館山市沼Aと同じ土地"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1jio0l",
+   "addr": "館山市犬石1678-161",
+   "price_man": 445.0,
+   "area_m2": 368.6,
+   "chimoku": "宅地",
+   "stage": "dup",
+   "reason": "館山市犬石（東拓建設）と同じ土地"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1jins9",
+   "addr": "館山市佐野583-119",
+   "price_man": 281.0,
+   "area_m2": 310.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-15ytio",
+   "addr": "館山市佐野794",
+   "price_man": 495.0,
+   "area_m2": 1936.0,
+   "chimoku": "",
+   "stage": "6",
+   "reason": "キャンプ用地として販売。水道の記載がない"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-dria1",
+   "addr": "館山市西長田",
+   "price_man": 200.0,
+   "area_m2": 264.5,
+   "chimoku": "",
+   "stage": "2",
+   "reason": "広さ不足（264.5㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-wdetn",
+   "addr": "館山市神余字藤原5359-1",
+   "price_man": 298.0,
+   "area_m2": 403.0,
+   "chimoku": "",
+   "stage": "6",
+   "reason": "地目が田で竹が生えている（農地転用と伐採）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-81k54",
+   "addr": "館山市大賀",
+   "price_man": 130.0,
+   "area_m2": 247.0,
+   "chimoku": "",
+   "stage": "2",
+   "reason": "広さ不足（247㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1ti4zw",
+   "addr": "館山市正木",
+   "price_man": 10.0,
+   "area_m2": 2378.0,
+   "chimoku": "",
+   "stage": "6",
+   "reason": "現況有姿の2,378㎡。水道の記載がない"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1q20bg",
+   "addr": "館山市沼B",
+   "price_man": 200.0,
+   "area_m2": 476.0,
+   "chimoku": "雑種地",
+   "stage": "near",
+   "reason": "平坦で二方道路だが、水道の記載がなく敷地側の側溝も写真で見えない"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1iniwb",
+   "addr": "（所在地の記載なし）",
+   "price_man": 380.0,
+   "area_m2": null,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "3,038坪の山林"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1itwky",
+   "addr": "（所在地の記載なし）",
+   "price_man": 330.0,
+   "area_m2": 684.3,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "地目が原野。水道の記載がない（海沿い）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1e5v6c",
+   "addr": "館山市見物148-14",
+   "price_man": 266.0,
+   "area_m2": 294.0,
+   "chimoku": "雑種地",
+   "stage": "2",
+   "reason": "道路に接する幅がわずかで、木が茂る"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1e5v33",
+   "addr": "館山市浜田33-8",
+   "price_man": 149.0,
+   "area_m2": 2470.0,
+   "chimoku": "雑種地",
+   "stage": "6",
+   "reason": "2,470㎡の雑種地。水道は「設置可」で未引込"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-19ysgb",
+   "addr": "館山市南条",
+   "price_man": 500.0,
+   "area_m2": 7740.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "地目が原野・山林"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-yi8lr",
+   "addr": "館山市神余",
+   "price_man": 130.0,
+   "area_m2": 9110.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-e5dsp",
+   "addr": "館山市出野尾山ノ神687～",
+   "price_man": 298.0,
+   "area_m2": 3867.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "地目が山林（販売終了と記載）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-d2xex",
+   "addr": "館山市出野尾山ノ神687～",
+   "price_man": 298.0,
+   "area_m2": 3867.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "館山市出野尾の山林と同じ土地"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-c4250",
+   "addr": "館山市神余字藤原5359-1",
+   "price_man": 450.0,
+   "area_m2": 403.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "館山市神余字藤原と同じ土地"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-c421u",
+   "addr": "館山市出野尾",
+   "price_man": 350.0,
+   "area_m2": 3867.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "館山市出野尾の山林と同じ土地"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1jscuy",
+   "addr": "（所在地の記載なし）",
+   "price_man": 150.0,
+   "area_m2": 500.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "古家付き（母屋と小屋2棟）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000199?ex=1",
+   "addr": "君津市上521-3",
+   "price_man": 262.0,
+   "area_m2": 433.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000233?ex=1",
+   "addr": "君津市高水[管理No.A2759]",
+   "price_man": 200.0,
+   "area_m2": 2112.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1faxfx",
+   "addr": "君津市上521-3他1筆",
+   "price_man": 262.0,
+   "area_m2": 433.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1ij4jv",
+   "addr": "君津市笹",
+   "price_man": null,
+   "area_m2": 4572.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "価格の記載がない"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1iczse",
+   "addr": "君津市山滝野271外3筆",
+   "price_man": 210.0,
+   "area_m2": 993.0,
+   "chimoku": "",
+   "stage": "6",
+   "reason": "キャンプ・山遊び用として販売。水道の記載がない"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-18w47l",
+   "addr": "君津市箕輪101-1.101-2",
+   "price_man": 380.0,
+   "area_m2": 570.5,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "竹や木が茂り、道路より高い斜面"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-16stn7",
+   "addr": "君津市坂畑1566-1他1筆",
+   "price_man": 324.0,
+   "area_m2": 716.0,
+   "chimoku": "宅地・山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-15x1cm",
+   "addr": "君津市柳城（EF）",
+   "price_man": 150.0,
+   "area_m2": 250.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000257?ex=1",
+   "addr": "富津市数馬-",
+   "price_man": 344.0,
+   "area_m2": 1424.0,
+   "chimoku": "雑種地",
+   "stage": "dup",
+   "reason": "SUUMOの富津市数馬と同じ土地"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000216?ex=1",
+   "addr": "富津市梨沢2140外9筆",
+   "price_man": 87.0,
+   "area_m2": 2891.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000238?ex=1",
+   "addr": "富津市佐貫[管理No.3691]",
+   "price_man": 480.0,
+   "area_m2": 1053.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000214?ex=1",
+   "addr": "富津市相川673外9筆",
+   "price_man": 344.0,
+   "area_m2": 11511.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000212?ex=1",
+   "addr": "富津市相川714-1外3筆",
+   "price_man": 408.0,
+   "area_m2": 3377.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000215?ex=1",
+   "addr": "富津市桜井551",
+   "price_man": 295.0,
+   "area_m2": 1956.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000256?ex=1",
+   "addr": "富津市不入斗-",
+   "price_man": 342.0,
+   "area_m2": 1889.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000217?ex=1",
+   "addr": "富津市相川353-5外2筆",
+   "price_man": 347.0,
+   "area_m2": 2875.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000258?ex=1",
+   "addr": "富津市数馬-",
+   "price_man": 388.0,
+   "area_m2": 624.0,
+   "chimoku": "原野",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000213?ex=1",
+   "addr": "富津市志駒380.381",
+   "price_man": 381.0,
+   "area_m2": 842.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1468010001234?ex=1",
+   "addr": "富津市上飯野",
+   "price_man": 80.0,
+   "area_m2": 1038.0,
+   "chimoku": "畑",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1q1xj0",
+   "addr": "富津市不入斗",
+   "price_man": 342.0,
+   "area_m2": 1889.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1q1wpu",
+   "addr": "富津市数馬",
+   "price_man": 344.0,
+   "area_m2": 1424.0,
+   "chimoku": "原野",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1q1w25",
+   "addr": "富津市数馬",
+   "price_man": 388.0,
+   "area_m2": 624.0,
+   "chimoku": "原野",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1l442l",
+   "addr": "富津市佐貫300・300-2・300-3",
+   "price_man": 480.0,
+   "area_m2": 1053.0,
+   "chimoku": "",
+   "stage": "6",
+   "reason": "小川に接したキャンプ用地。水道の記載がない"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1id15y",
+   "addr": "富津市相川673外9筆",
+   "price_man": 344.0,
+   "area_m2": 16293.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "地目が山林（山奥・飛地付き）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1id10o",
+   "addr": "富津市相川714-1外3筆",
+   "price_man": 408.0,
+   "area_m2": 3377.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "地目が山林・原野（山の谷間）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1id0wx",
+   "addr": "富津市梨沢2140外9筆",
+   "price_man": 87.0,
+   "area_m2": 2891.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "地目が山林（飛地7か所）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1i03ku",
+   "addr": "富津市相川353-5外2筆㉑",
+   "price_man": 347.0,
+   "area_m2": 2875.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-19ubag",
+   "addr": "富津市田倉(B3635)",
+   "price_man": 360.0,
+   "area_m2": 916.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-15yjbi",
+   "addr": "富津市桜井552他",
+   "price_man": 295.0,
+   "area_m2": 1956.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-15x29h",
+   "addr": "富津市志駒３８０他",
+   "price_man": 381.0,
+   "area_m2": 842.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1pp68s",
+   "addr": "富津市篠部",
+   "price_man": 0.001,
+   "area_m2": 1900.0,
+   "chimoku": "",
+   "stage": "6",
+   "reason": "家庭菜園向けの現況有姿。水道の記載がない"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1obei9",
+   "addr": "富津市富津",
+   "price_man": 200.0,
+   "area_m2": 756.0,
+   "chimoku": "",
+   "stage": "3",
+   "reason": "境界が明示されず、高潮浸水区域"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1l2tdo",
+   "addr": "富津市豊岡4360・4361-2・4359",
+   "price_man": 288.0,
+   "area_m2": 478.0,
+   "chimoku": "",
+   "stage": "6",
+   "reason": "林道に接する土地"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1hb1kd",
+   "addr": "富津市岩瀬939-10外1筆(B)",
+   "price_man": 303.0,
+   "area_m2": 334.0,
+   "chimoku": "田・公衆用道路",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-slj6c",
+   "addr": "富津市相川",
+   "price_man": 70.0,
+   "area_m2": 280.0,
+   "chimoku": "",
+   "stage": "2",
+   "reason": "広さ不足（280㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/alliance-h_1459630000226?ex=1",
+   "addr": "南房総市合戸1006他",
+   "price_man": 250.0,
+   "area_m2": 4329.9,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1id22p",
+   "addr": "南房総市宮下234他",
+   "price_man": 302.0,
+   "area_m2": 588.4,
+   "chimoku": "",
+   "stage": "near",
+   "reason": "平坦だが地目・水道・側溝が分からない（情報不足）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-166571",
+   "addr": "南房総市合戸(F・G・H)",
+   "price_man": 250.0,
+   "area_m2": 4329.9,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1jdk9y",
+   "addr": "（所在地の記載なし）",
+   "price_man": 148.0,
+   "area_m2": null,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "地目が山林"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-1rd0wh",
+   "addr": "南房総市千倉町瀬戸",
+   "price_man": 0.001,
+   "area_m2": 701.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "竹林。水道の記載がない"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-p3q3w",
+   "addr": "南房総市沓見768-9",
+   "price_man": null,
+   "area_m2": 690.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "価格の記載がない"
+  },
+  {
+   "site": "ジモティー",
+   "url": "https://jmty.jp/chiba/est-land/article-i9hur",
+   "addr": "南房総市大井",
+   "price_man": 50.0,
+   "area_m2": 3940.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "地目が山林"
+  },
+  {
+   "site": "家いちば",
+   "url": "https://www.ieichiba.com/project/P202500302南房総和田町K",
+   "addr": "南房総市和田町",
+   "price_man": 300.0,
+   "area_m2": null,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "家いちば",
+   "url": "https://www.ieichiba.com/project/P202500892南房総平久里下",
+   "addr": "南房総市平久里下",
+   "price_man": 158.0,
+   "area_m2": null,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "地目が山林（981㎡）"
+  },
+  {
+   "site": "家いちば",
+   "url": "https://www.ieichiba.com/project/P202500915君津大戸見",
+   "addr": "君津市大戸見",
+   "price_man": 150.0,
+   "area_m2": null,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "家いちば",
+   "url": "https://www.ieichiba.com/project/P202600363南房総富浦町豊岡H",
+   "addr": "南房総市富浦町豊岡",
+   "price_man": 450.0,
+   "area_m2": null,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "家いちば",
+   "url": "https://www.ieichiba.com/project/P202600408袖ケ浦野里H",
+   "addr": "袖ケ浦市野里",
+   "price_man": 500.0,
+   "area_m2": null,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "家いちば",
+   "url": "https://www.ieichiba.com/project/P202600655南房総和田町仁我浦",
+   "addr": "南房総市和田町仁我浦",
+   "price_man": 1.0,
+   "area_m2": null,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "家いちば",
+   "url": "https://www.ieichiba.com/project/P202601016千葉若葉区大宮町",
+   "addr": "千葉市若葉区大宮町",
+   "price_man": 450.0,
+   "area_m2": null,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104094570",
+   "addr": "館山市出野尾",
+   "price_man": 50.0,
+   "area_m2": 1041.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5103473125",
+   "addr": "館山市笠名",
+   "price_man": 100.0,
+   "area_m2": 269.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104902806",
+   "addr": "館山市犬石",
+   "price_man": 150.0,
+   "area_m2": 369.41,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5752064644",
+   "addr": "館山市船形",
+   "price_man": 190.0,
+   "area_m2": 300.0,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "排水が浸透式（側溝なし）、土砂災害特別警戒区域を含む、前面道路3m"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6969302949",
+   "addr": "館山市船形",
+   "price_man": 190.0,
+   "area_m2": 300.0,
+   "chimoku": "宅地",
+   "stage": "dup",
+   "reason": "館山市船形190万円と同じ土地（排水は浸透式・土砂災害特別警戒区域）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6978260228",
+   "addr": "館山市上真倉",
+   "price_man": 200.0,
+   "area_m2": 283.88,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "広さ不足（283.88㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6986012031",
+   "addr": "館山市笠名",
+   "price_man": 220.0,
+   "area_m2": 248.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5750322642",
+   "addr": "館山市藤原",
+   "price_man": 250.0,
+   "area_m2": 252.24,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "広さ不足（252.24㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6982647448",
+   "addr": "館山市上真倉",
+   "price_man": 250.0,
+   "area_m2": 621.91,
+   "chimoku": "宅地",
+   "stage": "near",
+   "reason": "接道2.5mの旗竿状で前面は私道。奥は約19×30mと広いが、駐車場を道路沿いに置けず引込が長い"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104832906",
+   "addr": "館山市川名",
+   "price_man": 280.0,
+   "area_m2": 307.43,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "水道の記載がない"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/2644515901",
+   "addr": "館山市神余",
+   "price_man": 300.0,
+   "area_m2": 460.0,
+   "chimoku": "山林",
+   "stage": "6",
+   "reason": "道路より約2m高く草木が茂る。急傾斜地まで12〜18m"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6955733556",
+   "addr": "館山市神余",
+   "price_man": 300.0,
+   "area_m2": 460.0,
+   "chimoku": "山林",
+   "stage": "dup",
+   "reason": "館山市神余300万円と同じ土地"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6955772868",
+   "addr": "館山市小原",
+   "price_man": 300.0,
+   "area_m2": 331.0,
+   "chimoku": "雑種地",
+   "stage": "6",
+   "reason": "水道の記載がない"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104484985",
+   "addr": "館山市佐野",
+   "price_man": 330.0,
+   "area_m2": 363.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104861367",
+   "addr": "館山市見物",
+   "price_man": 330.0,
+   "area_m2": 254.0,
+   "chimoku": "雑種地",
+   "stage": "2",
+   "reason": "広さ不足（254㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5102119756",
+   "addr": "館山市館山",
+   "price_man": 350.0,
+   "area_m2": 739.8,
+   "chimoku": "田",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6976246121",
+   "addr": "館山市神余",
+   "price_man": 350.0,
+   "area_m2": 483.0,
+   "chimoku": "他",
+   "stage": "6",
+   "reason": "道路より約2m高い盛土状"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6982649578",
+   "addr": "館山市佐野",
+   "price_man": 350.0,
+   "area_m2": 584.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6985006695",
+   "addr": "館山市笠名",
+   "price_man": 350.0,
+   "area_m2": 287.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104658913",
+   "addr": "館山市館山",
+   "price_man": 367.0,
+   "area_m2": 1213.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5752350632",
+   "addr": "館山市岡田",
+   "price_man": 375.0,
+   "area_m2": 563.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/2611191701",
+   "addr": "館山市大賀",
+   "price_man": 400.0,
+   "area_m2": 330.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/2647636301",
+   "addr": "館山市大賀",
+   "price_man": 400.0,
+   "area_m2": 491.0,
+   "chimoku": "他",
+   "stage": "near",
+   "reason": "高台（海抜約18m）で道路より数m高い見込み。推定位置では急傾斜地警戒区域に接する"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5102129239",
+   "addr": "館山市大賀",
+   "price_man": 400.0,
+   "area_m2": 330.0,
+   "chimoku": "畑（現況地目：畑）",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104850653",
+   "addr": "館山市宮城",
+   "price_man": 400.0,
+   "area_m2": 249.52,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "広さ不足（249.52㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5752769095",
+   "addr": "館山市佐野",
+   "price_man": 400.0,
+   "area_m2": 264.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5103733739",
+   "addr": "館山市正木",
+   "price_man": 430.0,
+   "area_m2": 354.09,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "接道2.1mの旗竿地。駐車場を道路沿いに置けない"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6976318527",
+   "addr": "館山市洲宮",
+   "price_man": 450.0,
+   "area_m2": 387.0,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "水道の記載がない"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6976817887",
+   "addr": "館山市佐野",
+   "price_man": 450.0,
+   "area_m2": 414.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104745073",
+   "addr": "館山市出野尾",
+   "price_man": 480.0,
+   "area_m2": 4355.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5101858698",
+   "addr": "館山市下真倉",
+   "price_man": 490.0,
+   "area_m2": 241.21,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104675019",
+   "addr": "館山市沼",
+   "price_man": 498.0,
+   "area_m2": 251.23,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "広さ不足（251.23㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5103109261",
+   "addr": "館山市大賀",
+   "price_man": 500.0,
+   "area_m2": 670.16,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "草木が茂り起伏がある。道路に接する幅が約2m"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104866001",
+   "addr": "館山市上真倉",
+   "price_man": 500.0,
+   "area_m2": 301.0,
+   "chimoku": "宅地",
+   "stage": "near",
+   "reason": "前面が幅2.6mの私道（セットバックと掘削の承諾が要る）。推定の形では5×5mの駐車場でぎりぎり"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6978986244",
+   "addr": "館山市佐野",
+   "price_man": 500.0,
+   "area_m2": 366.0,
+   "chimoku": "田",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6984823371",
+   "addr": "館山市上真倉",
+   "price_man": 500.0,
+   "area_m2": 301.0,
+   "chimoku": "他",
+   "stage": "dup",
+   "reason": "上真倉500万円と同じ土地（別の会社の掲載）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5752787382",
+   "addr": "木更津市真里",
+   "price_man": 273.0,
+   "area_m2": 267.76,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "広さ不足（267.76㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5101560157",
+   "addr": "木更津市小浜",
+   "price_man": 300.0,
+   "area_m2": 438.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6984218569",
+   "addr": "木更津市真里谷",
+   "price_man": 350.0,
+   "area_m2": 475.18,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "水が井戸"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104841241",
+   "addr": "木更津市小浜",
+   "price_man": 380.0,
+   "area_m2": 1064.46,
+   "chimoku": "宅地",
+   "stage": "3",
+   "reason": "狭い2項道路の奥。津波区域まで14m・高潮区域まで6m"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5101560159",
+   "addr": "木更津市小浜",
+   "price_man": 500.0,
+   "area_m2": 261.0,
+   "chimoku": "畑",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104938957",
+   "addr": "木更津市笹子",
+   "price_man": 500.0,
+   "area_m2": 541.0,
+   "chimoku": "田",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5103164777",
+   "addr": "君津市鹿野山",
+   "price_man": 300.0,
+   "area_m2": 295.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6975227017",
+   "addr": "君津市大坂",
+   "price_man": 450.0,
+   "area_m2": 13123.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5102946479",
+   "addr": "君津市鹿野山",
+   "price_man": 500.0,
+   "area_m2": 278.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5103160904",
+   "addr": "君津市福岡",
+   "price_man": 500.0,
+   "area_m2": 274.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6981819802",
+   "addr": "君津市浦田",
+   "price_man": 500.0,
+   "area_m2": 654.0,
+   "chimoku": "田",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5105011560",
+   "addr": "富津市花香谷",
+   "price_man": 88.0,
+   "area_m2": 344.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104875264",
+   "addr": "富津市湊",
+   "price_man": 198.0,
+   "area_m2": 320.66,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104951447",
+   "addr": "富津市湊",
+   "price_man": 198.0,
+   "area_m2": 320.66,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104972116",
+   "addr": "富津市小久保",
+   "price_man": 230.0,
+   "area_m2": 314.0,
+   "chimoku": "山林",
+   "stage": "near",
+   "reason": "形が約8%足りない（入る長方形は最大13.48×10.97m）。地目が山林・急傾斜地まで10m"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104475425",
+   "addr": "富津市花香谷",
+   "price_man": 240.0,
+   "area_m2": 311.0,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "水道が通っていない・私設管（引込や負担金がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6979760483",
+   "addr": "富津市竹岡",
+   "price_man": 251.68,
+   "area_m2": 416.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5753033015",
+   "addr": "富津市湊",
+   "price_man": 300.0,
+   "area_m2": 333.0,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "設備（水道）の記載がない"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6972157454",
+   "addr": "富津市中",
+   "price_man": 300.0,
+   "area_m2": 331.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5102169621",
+   "addr": "富津市六野",
+   "price_man": 390.0,
+   "area_m2": 1129.5,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5102169622",
+   "addr": "富津市田原",
+   "price_man": 390.0,
+   "area_m2": 462.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6981179077",
+   "addr": "富津市中",
+   "price_man": 476.0,
+   "area_m2": 525.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104043998",
+   "addr": "富津市西大和田",
+   "price_man": 498.0,
+   "area_m2": 586.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6970891210",
+   "addr": "富津市二間塚",
+   "price_man": 500.0,
+   "area_m2": 330.14,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "市街化調整区域（建築の許可が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6984034687",
+   "addr": "南房総市和田町小向",
+   "price_man": 0.01,
+   "area_m2": 681.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5103323630",
+   "addr": "南房総市千倉町川合",
+   "price_man": 50.0,
+   "area_m2": 290.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104811353",
+   "addr": "南房総市吉沢",
+   "price_man": 150.0,
+   "area_m2": 1024.0,
+   "chimoku": "田",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6982390002",
+   "addr": "南房総市和田町柴",
+   "price_man": 150.0,
+   "area_m2": 392.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/3232096101",
+   "addr": "南房総市和田町海発",
+   "price_man": 180.0,
+   "area_m2": 572.8,
+   "chimoku": "宅地",
+   "stage": "3",
+   "reason": "津波で1〜3m浸水する区域"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5102439671",
+   "addr": "南房総市千倉町白子",
+   "price_man": 180.0,
+   "area_m2": 474.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104501156",
+   "addr": "南房総市和田町花園",
+   "price_man": 180.0,
+   "area_m2": 545.0,
+   "chimoku": "他",
+   "stage": "6",
+   "reason": "設備（水道）の記載がない"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5101507093",
+   "addr": "南房総市千倉町瀬戸",
+   "price_man": 200.0,
+   "area_m2": 338.0,
+   "chimoku": "雑種地",
+   "stage": "6",
+   "reason": "設備（水道）の記載がない"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104278502",
+   "addr": "南房総市荒川",
+   "price_man": 200.0,
+   "area_m2": 3385.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5750407062",
+   "addr": "南房総市白浜町滝口",
+   "price_man": 200.0,
+   "area_m2": 340.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104753933",
+   "addr": "南房総市和田町花園",
+   "price_man": 230.0,
+   "area_m2": 325.79,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "設備（水道）の記載がない"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5102334801",
+   "addr": "南房総市千倉町白子",
+   "price_man": 240.0,
+   "area_m2": 290.9,
+   "chimoku": "原野（現況地目：宅地）",
+   "stage": "3",
+   "reason": "津波で5〜10m浸水する区域"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104846363",
+   "addr": "南房総市西原",
+   "price_man": 250.0,
+   "area_m2": 1108.42,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6968505281",
+   "addr": "南房総市和田町海発",
+   "price_man": 250.0,
+   "area_m2": 276.0,
+   "chimoku": "田",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6976884055",
+   "addr": "南房総市府中",
+   "price_man": 250.0,
+   "area_m2": 320.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5752602260",
+   "addr": "南房総市富浦町　青木",
+   "price_man": 257.0,
+   "area_m2": 425.99,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5102334805",
+   "addr": "南房総市千倉町白子",
+   "price_man": 300.0,
+   "area_m2": 463.45,
+   "chimoku": "宅地（現況地目：宅地）",
+   "stage": "3",
+   "reason": "津波で10〜20m浸水する区域"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5103348356",
+   "addr": "南房総市千倉町瀬戸",
+   "price_man": 300.0,
+   "area_m2": 326.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5103675440",
+   "addr": "南房総市千倉町瀬戸",
+   "price_man": 300.0,
+   "area_m2": 397.0,
+   "chimoku": "田",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104034801",
+   "addr": "南房総市和田町小川",
+   "price_man": 300.0,
+   "area_m2": 496.24,
+   "chimoku": "宅地",
+   "stage": "3",
+   "reason": "地すべり警戒区域の中"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104773904",
+   "addr": "南房総市千倉町北朝夷",
+   "price_man": 300.0,
+   "area_m2": 714.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6980163246",
+   "addr": "南房総市和田町海発",
+   "price_man": 300.0,
+   "area_m2": 893.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6984312034",
+   "addr": "南房総市白浜町白浜",
+   "price_man": 308.0,
+   "area_m2": 254.54,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "広さ不足（254.54㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6955351460",
+   "addr": "南房総市白子",
+   "price_man": 350.0,
+   "area_m2": 314.81,
+   "chimoku": "他",
+   "stage": "3",
+   "reason": "津波で3〜5m浸水する区域"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6963874221",
+   "addr": "南房総市沓見",
+   "price_man": 350.0,
+   "area_m2": 330.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6973338871",
+   "addr": "南房総市和田町小川",
+   "price_man": 350.0,
+   "area_m2": 374.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6984789824",
+   "addr": "南房総市千倉町南朝夷",
+   "price_man": 350.0,
+   "area_m2": 2982.62,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5752528253",
+   "addr": "南房総市白浜町白浜",
+   "price_man": 380.0,
+   "area_m2": 288.66,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "広さ不足（288.66㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5102286550",
+   "addr": "南房総市千倉町瀬戸",
+   "price_man": 390.0,
+   "area_m2": 708.99,
+   "chimoku": "宅地（現況地目：宅地）",
+   "stage": "3",
+   "reason": "津波で10〜20m浸水する区域"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104621770",
+   "addr": "南房総市安馬谷",
+   "price_man": 430.0,
+   "area_m2": 358.39,
+   "chimoku": "宅地",
+   "stage": "3",
+   "reason": "津波で5〜10m浸水する区域（洪水も0.3〜0.5m）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104608189",
+   "addr": "南房総市千代",
+   "price_man": 450.0,
+   "area_m2": 274.0,
+   "chimoku": "田",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104621771",
+   "addr": "南房総市安馬谷",
+   "price_man": 450.0,
+   "area_m2": 318.64,
+   "chimoku": "宅地",
+   "stage": "3",
+   "reason": "津波で5〜10m浸水する区域（洪水も0.3〜0.5m）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6956232391",
+   "addr": "南房総市和田町下三原",
+   "price_man": 450.0,
+   "area_m2": 1237.0,
+   "chimoku": "宅地",
+   "stage": "1",
+   "reason": "古家付き（解体費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6983412444",
+   "addr": "南房総市千倉町瀬戸",
+   "price_man": 450.0,
+   "area_m2": 275.0,
+   "chimoku": "山林",
+   "stage": "1",
+   "reason": "地目が山林・原野（伐採・造成費がかかる）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6983893827",
+   "addr": "南房総市千倉町南朝夷",
+   "price_man": 450.0,
+   "area_m2": 342.35,
+   "chimoku": "宅地",
+   "stage": "3",
+   "reason": "津波で5〜10m浸水する区域"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6984602509",
+   "addr": "南房総市白浜町滝口",
+   "price_man": 450.0,
+   "area_m2": 329.0,
+   "chimoku": "雑種地",
+   "stage": "6",
+   "reason": "設備（水道）の記載がない"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6973065182",
+   "addr": "南房総市千倉町平舘",
+   "price_man": 475.0,
+   "area_m2": 315.38,
+   "chimoku": "宅地",
+   "stage": "6",
+   "reason": "水道の記載がない"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104450561",
+   "addr": "南房総市白浜町乙浜",
+   "price_man": 480.0,
+   "area_m2": 251.23,
+   "chimoku": "宅地",
+   "stage": "2",
+   "reason": "広さ不足（251.23㎡、目安290㎡未満）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/6984119074",
+   "addr": "南房総市千倉町平磯",
+   "price_man": 480.0,
+   "area_m2": 522.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104636325",
+   "addr": "南房総市白浜町白浜",
+   "price_man": 495.0,
+   "area_m2": 327.0,
+   "chimoku": "田",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "ハトマークサイト",
+   "url": "https://www.hatomarksite.com/search/zentaku/bukken/5104753500",
+   "addr": "南房総市千倉町牧田",
+   "price_man": 500.0,
+   "area_m2": 496.0,
+   "chimoku": "畑",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "鋸南リゾート",
+   "url": "https://kyonan-resort.co.jp/real_estate/44483/",
+   "addr": "富津市金谷の売地127坪 450万円",
+   "price_man": 450.0,
+   "area_m2": 419.8,
+   "chimoku": "",
+   "stage": "4",
+   "reason": "金谷は2026年9月の台風25号の地すべりで孤立が続いている地区"
+  },
+  {
+   "site": "鋸南リゾート",
+   "url": "https://kyonan-resort.co.jp/real_estate/36679/",
+   "addr": "館山市佐野 82坪",
+   "price_man": 370.0,
+   "area_m2": 271.1,
+   "chimoku": "",
+   "stage": "2",
+   "reason": "広さ不足（271.1㎡、目安290㎡未満）"
+  },
+  {
+   "site": "鋸南リゾート",
+   "url": "https://kyonan-resort.co.jp/real_estate/35018/",
+   "addr": "南房総市白浜町根本116坪",
+   "price_man": 450.0,
+   "area_m2": 383.5,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "地目に山林・畑を含み農地法5条の許可が要る。土砂災害警戒区域。前面道路は幅2〜3m"
+  },
+  {
+   "site": "鋸南リゾート",
+   "url": "https://kyonan-resort.co.jp/real_estate/33285/",
+   "addr": "富津市海良　ソロキャンプ用地154坪",
+   "price_man": 480.0,
+   "area_m2": 509.1,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "がけ条例で居室のある建物は建てられないと明記。土砂災害警戒区域"
+  },
+  {
+   "site": "nsu.estate",
+   "url": "https://nsu.estate/category/land/ (list page; detail link not matched)",
+   "addr": "館山市笠名 75坪",
+   "price_man": 220.0,
+   "area_m2": 248.0,
+   "chimoku": "",
+   "stage": "unk",
+   "reason": "詳細ページを読めず未確認（海沿いの立地）"
+  },
+  {
+   "site": "nsu.estate",
+   "url": "https://nsu.estate/category/land/ (list page; detail link not matched)",
+   "addr": "南房総市千倉町川合 181坪",
+   "price_man": 240.0,
+   "area_m2": 600.0,
+   "chimoku": "",
+   "stage": "1",
+   "reason": "倉庫付き（解体費がかかる）"
+  },
+  {
+   "site": "nsu.estate",
+   "url": "https://nsu.estate/category/land/ (list page; detail link not matched)",
+   "addr": "南房総市白浜町根本 116坪",
+   "price_man": 450.0,
+   "area_m2": 385.86,
+   "chimoku": "",
+   "stage": "unk",
+   "reason": "詳細ページを読めず未確認（海沿いの立地）"
+  },
+  {
+   "site": "nsu.estate",
+   "url": "https://nsu.estate/category/land/ (list page; detail link not matched)",
+   "addr": "南房総市千倉町忽戸 103坪",
+   "price_man": 480.0,
+   "area_m2": 341.89,
+   "chimoku": "",
+   "stage": "unk",
+   "reason": "詳細ページを読めず未確認（海沿いの立地）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12226/020.html",
+   "addr": "数馬（東拓建設の売地）",
+   "price_man": 388.0,
+   "area_m2": 624.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12226/006.html",
+   "addr": "不入斗（東拓建設の売地）",
+   "price_man": 342.0,
+   "area_m2": 1889.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12422/004.html",
+   "addr": "上市場（東拓建設の売地）",
+   "price_man": 415.0,
+   "area_m2": 1375.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12205/049.html",
+   "addr": "沼（東拓建設の売地）",
+   "price_man": 304.0,
+   "area_m2": 502.75,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12226/035.html",
+   "addr": "佐貫（東拓建設の売地）",
+   "price_man": 480.0,
+   "area_m2": 1053.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12225/074.html",
+   "addr": "高水（東拓建設の売地）",
+   "price_man": 200.0,
+   "area_m2": 2112.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12223/041.html",
+   "addr": "西（東拓建設の売地）",
+   "price_man": 180.0,
+   "area_m2": 825.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12205/008.html",
+   "addr": "犬石（東拓建設の売地）",
+   "price_man": 445.0,
+   "area_m2": 368.55,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12234/026.html",
+   "addr": "合戸（東拓建設の売地）",
+   "price_man": 250.0,
+   "area_m2": 4329.91,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12226/001.html",
+   "addr": "相川（東拓建設の売地）",
+   "price_man": 408.0,
+   "area_m2": 3377.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12226/037.html",
+   "addr": "志駒（東拓建設の売地）",
+   "price_man": 381.0,
+   "area_m2": 842.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12226/032.html",
+   "addr": "桜井（東拓建設の売地）",
+   "price_man": 295.0,
+   "area_m2": 1956.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "東拓建設",
+   "url": "https://www.totaku.com/area1b2/city_cr12225/031.html",
+   "addr": "上（東拓建設の売地）",
+   "price_man": 262.0,
+   "area_m2": 433.0,
+   "chimoku": "",
+   "stage": "dup",
+   "reason": "ジモティー・Yahoo!に出ている東拓建設の自社売地と同じ（山林・キャンプ用地・水道の記載なし）"
+  },
+  {
+   "site": "富津市空き家バンク",
+   "url": "https://www.city.futtsu.lg.jp/0000007202.html",
+   "addr": "富津市二間塚 1876-1、1876-7",
+   "price_man": 680.0,
+   "area_m2": 397.0,
+   "chimoku": "現況 雑種地 / 登記 山林",
+   "stage": "1",
+   "reason": "予算超過（680万円）"
+  },
+  {
+   "site": "富津市空き家バンク",
+   "url": "https://www.city.futtsu.lg.jp/0000007202.html",
+   "addr": "富津市岩瀬683-5",
+   "price_man": 300.0,
+   "area_m2": 185.37,
+   "chimoku": "現況 雑種地 / 登記 宅地",
+   "stage": "6",
+   "reason": "水道が通っていない・私設管（引込や負担金がかかる）"
+  },
+  {
+   "site": "アイビーホーム",
+   "url": "https://www.aibyhome.com/search/article.php?id=164",
+   "addr": "富津市竹岡",
+   "price_man": 398,
+   "area_m2": 314.04,
+   "chimoku": "宅地",
+   "stage": "cand2",
+   "reason": "要確認（区画図がなく推定の形では入る・津波0.3m未満の区域内・側溝が写真で見えない）"
+  },
+  {
+   "site": "アイビーホーム",
+   "url": "https://www.aibyhome.com/search/article.php?id=117",
+   "addr": "富津市売津",
+   "price_man": 498,
+   "area_m2": 331,
+   "chimoku": "田",
+   "stage": "6",
+   "reason": "地目が田・畑（農地転用の手続きと盛り土が要る）"
+  },
+  {
+   "site": "アイビーホーム",
+   "url": "https://www.aibyhome.com/search/article.php?id=65",
+   "addr": "富津市売津字舞台",
+   "price_man": 350,
+   "area_m2": 312,
+   "chimoku": "雑種地",
+   "stage": "6",
+   "reason": "幅の狭い私道の奥。敷地内に井戸と水路があり裏は法面"
+  }
+ ]
+}
