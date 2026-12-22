@@ -117,10 +117,11 @@ header,main{max-width:1100px;margin:auto;padding:0 20px}header{padding-top:40px}
 .split{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.split.four{grid-template-columns:1.35fr 1fr 1fr 1fr}.split div{background:#f4f4f2;border-radius:8px;padding:10px 12px}.split span,.split b,.split small{display:block}.split span{font-size:13px}.split b{font-size:19px}
 .tabs{display:flex;gap:8px;margin:14px 0 22px}.tabs a{flex:1;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;line-height:1.5}.tabs a span{display:block;font-weight:400;font-size:12px;color:var(--sub)}.tabs a.on{background:#1d1d1f;color:#fff;border-color:#1d1d1f}.tabs a.on span{color:#d2d2d7}@media(max-width:640px){.two,.split{grid-template-columns:1fr}.split.four{grid-template-columns:1fr 1fr}.split b{font-size:17px}.tabs{flex-direction:column}.card{padding:16px 14px}.kv td{overflow-wrap:anywhere}}"""
 out = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>吉永が見た目でピックアップした家（中古7件の比較）</title><style>{CSS}</style></head><body>
-<header><p class="note"><a href="./">← トップに戻る</a></p><nav class="tabs"><a class="on" aria-current="page" href="hikaku.html">吉永が見た目でピックアップした家<span>木更津・袖ケ浦・富津の中古7件</span></a><a href="shisan/">Claude Codeがリサーチした家<span>千葉県全体から、コスパと資産価値で選んだ10件</span></a></nav><h1>吉永が見た目でピックアップした家<br>中古7件の相場との差・値下がりの比較</h1><p>木更津・袖ケ浦・富津の中古住宅7件（掲載中{len(live)}件・終了{len(gone)}件）を、{Y}年{MO}月22日のSUUMOの情報で比べました。広告に内訳は載っていないため、土地と建物の金額は周辺の地価から出した仮説です。</p></header><main>
+<header><p class="note"><a href="./">← トップに戻る</a></p><nav class="tabs"><a class="on" aria-current="page" href="hikaku.html">吉永が見た目でピックアップした家<span>木更津・袖ケ浦・富津の中古7件</span></a><a href="shisan/">Claude Codeがリサーチした家<span>千葉県全体から選んだ20件（価格帯ごとに10件）</span></a></nav><h1>吉永が見た目でピックアップした家<br>中古7件の相場との差・値下がりの比較</h1><p>木更津・袖ケ浦・富津の中古住宅7件（掲載中{len(live)}件・終了{len(gone)}件）を、{Y}年{MO}月22日のSUUMOの情報で比べました。広告に内訳は載っていないため、土地と建物の金額は周辺の地価から出した仮説です。</p></header><main>
 <div class="ans"><p><b>いちばん値下がりしにくそうなのは、{e(top["name"])}（{top["price"]:,}万円）です。</b>10年後の見立ては約{r10(top["f"][0])}万円（−{top["rate"]*100:.0f}%）です。</p>
 <p>2位の{e(sec["name"])}（−{sec["rate"]*100:.0f}%）とは僅差で、誤差の範囲です。土地の割合は{e(sec["name"])}のほうが高く（{sec["share"]*100:.0f}%と{top["share"]*100:.0f}%）、{e(top["name"])}は建物が広い分だけ上回ります。さらに、売主から直接買えるので仲介手数料もかかりません（この計算の外）。</p>
-<p><b>相場と比べると、掲載中の{len(live)}件はどれも高めです。</b>千束台の2件（{off(top)}・{off(sec)}）は誤差の範囲で、ほぼ相場並みです。大久保6丁目（{off(next(x for x in live if x["id"] == "okubo6"))}）は割高がはっきりしています。</p>
+<p><b>相場と比べると、千束台の2件（{off(top)}・{off(sec)}）とのぞみ野（{off(next(x for x in live if x["id"] == "nozomino"))}）は、ほぼ相場どおりです。</b>蔵波（{off(next(x for x in live if x["id"] == "kurawami"))}）は少し高めですが、誤差の範囲です。大久保6丁目（{off(next(x for x in live if x["id"] == "okubo6"))}）は割高がはっきりしています。</p>
+<p class="note">相場との差は2026年12月22日に訂正しました。はじめは4,000万円以下の家だけで計算していて、相場が低めに出ていました（千束台2丁目は+10%、のぞみ野は+13%と書いていました）。</p>
 <p>場所で見ても千束台がいちばん強く、3位以下とは差があります。金谷は、住宅としては最も値下がりしやすい見立てです。</p>
 <p>新築の計画の家と比べると、費用は中古のほうが安上がりです（<a href="#shinchiku">備考：新築で建てる場合とどちらが得か</a>）。</p></div>
 <h2>7件の比較</h2><p class="note">単位は万円。10年後の値下がりが小さい順。10年後の欄の下段は、低めと高めの見立て。<span class="key"><i class="l"></i>土地<i class="b"></i>建物</span></p>
@@ -130,7 +131,7 @@ out = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name=
 <h2>物件ごとの内容</h2>{cards}
 {shin()}
 <h2>災害リスク</h2>{tbl(["物件", "標高", "土砂災害の警戒区域", "浸水（洪水・高潮・津波）"], D["hazard"])}<p class="note">SUUMOの地図の位置で調べました。実際の敷地とは数百mずれることがあるので、買う前に正確な住所で確かめてください。</p>
-<h2>計算のしかた</h2><ul><li><b>同じ条件の相場</b>：千葉県で売出中の4,000万円以下の一戸建て約4,700件から計算した（Claude Codeがリサーチした家と同じ計算式）。成約価格ではない。のぞみ野のガレージは床面積の半分だけ数えた。</li><li><b>土地</b>：近くの基準地価・公示地価と、売地の売出価格から坪単価を決め、面積を掛けた。</li><li><b>今の建物</b>：価格 − 土地。</li>
+<h2>計算のしかた</h2><ul><li><b>同じ条件の相場</b>：千葉県で売出中の9,000万円以下の一戸建て約6,900件から計算した（Claude Codeがリサーチした家と同じ計算式）。成約価格ではない。のぞみ野のガレージは床面積の半分だけ数えた。</li><li><b>土地</b>：近くの基準地価・公示地価と、売地の売出価格から坪単価を決め、面積を掛けた。</li><li><b>今の建物</b>：価格 − 土地。</li>
 <li><b>10年後の建物</b>：同じ家を今建てる費用を坪{M["cost"][1]}万円（低め{M["cost"][0]}・高め{M["cost"][2]}）と置き、{M["life"]}年で1割まで下がるとした。ガレージは半額で計算。</li>
 <li><b>10年後の土地</b>：千束台は+10%、金谷は−15%、ほかは横ばいと置いた。</li><li><b>入れていないもの</b>：仲介手数料・税金・修理費・物価の上昇・宿としての収入。</li></ul>
 <p>坪単価・建築費・10年後の土地の変化は、どれも仮の数字です。不動産会社の査定や鑑定ではないので、金額そのものより物件どうしの順番を見る資料として使ってください。</p>

@@ -97,7 +97,7 @@ def main():
 <div class="fact"><b>{len(R)}件</b><span>見たが外した物件</span></div>
 </div></header>
 <main>
-<p class="btns" style="margin-top:28px"><a class="btn" href="hikaku.html">吉永が見た目でピックアップした家（中古7件）</a> <a class="btn" href="shisan/">Claude Codeがリサーチした家（10件）</a></p>
+<p class="btns" style="margin-top:28px"><a class="btn" href="hikaku.html">吉永が見た目でピックアップした家（中古7件）</a> <a class="btn" href="shisan/">Claude Codeがリサーチした家（20件）</a></p>
 <h2>結論（{e(last["date"])}時点）</h2>
 <p>{e(last["result"])}</p>
 <p>中古住宅で「中庭」とうたう物件のほとんどは、玄関脇の坪庭や家の中の光庭でした。<b>リビングの前の広い中庭を塀で囲み、中庭側を全面ガラスにした家</b>は、建築家に頼んだ注文住宅に多い造りで、中古で出ることがまれです。出てもR不動産のような専門サイトで売られ、すぐに売れてしまいます（我孫子市の例）。</p>
