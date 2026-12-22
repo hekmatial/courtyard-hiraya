@@ -1,5 +1,5 @@
 """中古物件の「土地と建物の内訳・値下がり」比較ページを hikaku.json から作る。
-  python3 tools/hikaku/mk_hikaku.py                       → 公開用 hikaku.html（外観は自作の略図）
+  python3 tools/hikaku/mk_hikaku.py                       → 公開用 hikaku.html（写真なし。SUUMOへのボタン）
   python3 tools/hikaku/mk_hikaku.py --photos DIR OUT.html → 手元用（DIR の写真を埋め込む。公開しない）
 """
 import base64, html, json, os, sys
@@ -29,18 +29,6 @@ live.sort(key=lambda x: x["rate"])
 gone = [x for x in D["items"] if "price" not in x]
 url = lambda x: f'https://suumo.jp/chukoikkodate/chiba/sc_{x["city"]}/nc_{x["nc"]}/'
 
-# 外観の略図（写真の特徴をもとに描いた自作の図。写真のトレースではない）
-R = lambda x, y, w, h, c, s="": f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}" {s}/>'
-G = lambda p, c: f'<polygon points="{p}" fill="{c}"/>'
-W = "#cfe3ee"
-ART = {
- "senzokudai2": R(90,50,75,110,"#33353a")+R(165,42,75,64,"#ece9e2")+R(160,38,85,8,"#26272b")+R(90,105,75,55,"#ddd3c6")+R(165,95,75,65,"#8d9299")+R(105,66,30,9,W)+R(182,62,20,12,W)+R(207,62,20,12,W)+R(104,120,8,24,W)+R(70,160,190,22,"#c9c9c6")+'<circle cx="60" cy="140" r="17" fill="#6d9a55"/><circle cx="262" cy="145" r="15" fill="#6d9a55"/>',
- "senzokudai1": G("75,48 245,42 245,160 75,160","#30333a")+R(98,72,24,9,W)+R(160,72,24,9,W)+R(189,72,14,9,W)+R(208,72,26,9,W)+R(165,118,62,24,"#1f2126")+R(170,124,52,16,W)+"".join(R(125,130+i*7,150,5,"#5a4a40") for i in range(5))+R(78,134,44,34,"#777b80")+R(60,166,220,6,"#b9b9b5"),
- "nozomino": G("85,28 240,72 240,160 85,160","#1f2838")+R(150,72,8,20,W)+R(162,74,8,20,W)+R(195,82,8,18,W)+R(207,84,8,18,W)+"".join(R(92+j*52,112,46,48,"#a9adb0")+"".join(R(92+j*52,118+i*8,46,1.5,"#8a8e92") for i in range(5)) for j in range(2))+R(200,118,16,42,"#8a5a36")+R(75,160,190,20,"#c9c9c6"),
- "kurawami": G("50,92 118,92 118,160 50,160","#2f3237")+R(92,94,26,66,"#6b5748")+G("118,92 190,72 190,160 118,160","#35383e")+G("190,72 232,42 285,66 285,160 190,160","#2a2d32")+R(182,104,14,56,"#b5673a")+R(240,92,24,52,W)+R(140,160,150,12,"#a9a59c")+'<circle cx="215" cy="135" r="19" fill="#5f8f4c"/><rect x="262" y="20" width="5" height="150" fill="#8b8b86"/><circle cx="264" cy="98" r="9" fill="#d8784a"/><circle cx="264" cy="98" r="6" fill="#dde8ee"/>',
- "okubo6": G("95,78 165,26 165,160 95,160","#50657a")+G("165,26 255,76 255,160 165,160","#34475c")+G("172,58 246,88 246,98 172,68",W)+R(118,78,9,20,W)+R(178,112,76,48,"#5b4231")+R(192,120,48,36,W)+R(100,112,40,6,"#22282f")+R(108,120,16,40,"#a8703f")+R(40,160,150,18,"#c9c9c6")+R(195,152,95,18,"#e8e8e4")+'<circle cx="272" cy="128" r="17" fill="#7ea35f"/>',
- "kanaya": G("95,55 185,30 185,150 95,150","#f3f1ec")+G("185,82 275,68 275,150 185,150","#e8e5de")+R(108,62,30,18,"#2b2d30")+R(146,56,34,32,"#2b2d30")+R(146,82,34,2,"#999")+R(140,104,40,46,"#26282b")+R(192,102,76,46,"#26282b")+"".join(R(192,108+i*8,76,1.5,"#4a4d52") for i in range(5))+R(20,150,290,34,"#86b05c")+R(20,128,60,22,"#5b87a8")+"".join(f'<path d="M285 152 q{dx} -26 {dx*1.7} -8" stroke="#3f7340" stroke-width="5" fill="none"/>' for dx in (-16,-7,7,14)),
-}
 def pic(x):
     if PH:
         out = ""
@@ -48,8 +36,7 @@ def pic(x):
             b = base64.b64encode(open(os.path.join(PH, f'{x["nc"]}_{n}.jpg'), "rb").read()).decode()
             out += f'<img alt="{e(x["name"])}の写真" src="data:image/jpeg;base64,{b}">'
         return out
-    return (f'<svg viewBox="0 0 320 190" role="img" aria-label="{e(x["name"])}の外観の略図"><rect width="320" height="190" fill="#e6eff4"/>'
-            f'<rect y="160" width="320" height="30" fill="#d5d3cb"/>{ART[x["id"]]}</svg><p class="note">外観の略図（自作）</p>')
+    return f'<a class="photo" href="{url(x)}" target="_blank" rel="noopener"><b>写真を見る</b><span>SUUMOの広告が開きます</span></a>'
 
 ul = lambda a: "<ul>" + "".join(f"<li>{e(s)}</li>" for s in a) + "</ul>"
 bar = lambda x: (f'<div class="bar"><i class="l" style="width:{x["share"]*100:.1f}%"></i><i class="b" style="width:{100-x["share"]*100:.1f}%"></i></div>')
@@ -68,7 +55,7 @@ for i, x in enumerate(live, 1):
       f'<div><span>10年後の見立て</span><b>約{r10(x["f"][0])}万円</b><small>今より約{r10(x["drop"])}万円下がる</small></div></div>{bar(x)}'
       f'<p><b>土地の根拠</b>：{e(x["basis"])}坪{x["land_unit"][1]}万円 × {x["tsubo"]:.1f}坪で計算。</p>'
       f'<div class="two"><div><h4>値下がりしにくい点</h4>{ul(x["good"])}</div><div><h4>値下がりしやすい点</h4>{ul(x["bad"])}</div></div><h4>買う前に聞くこと</h4>{ul(x["ask"])}'
-      f'<table class="kv">{"".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a, b in kv)}</table><p><a class="btn" href="{url(x)}">SUUMOの広告を見る</a></p></section>')
+      f'<table class="kv">{"".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a, b in kv)}</table></section>')
 for x in gone:
     cards += f'<section class="card" id="{x["id"]}"><h3>{e(x["full"])}（物件番号 {x["nc"]}）</h3><p><b>公開終了のため、データ取得不可。</b>{e(x["last_seen"])}に開いたところ、広告はもう消えていました。同じ千束台1丁目では3,790万円の家が掲載中ですが、同じ建物かどうかは確かめられません。</p></section>'
 
@@ -125,11 +112,11 @@ header,main{max-width:1100px;margin:auto;padding:0 20px}header{padding-top:40px}
 .note,small{color:var(--sub);font-size:12px}.ans,.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}.ans p{margin:6px 0}.card{margin:18px 0;scroll-margin-top:12px}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:14px;border:1px solid var(--line)}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}tr:first-child>th,.kv th{background:#f4f4f2}.main{min-width:900px}.cmp{min-width:680px}.n{text-align:right;white-space:nowrap}.c{text-align:center}.w{width:150px}.kv th{width:28%}.kv{margin-top:14px}
 .bar{display:flex;gap:2px;height:12px;border-radius:4px;overflow:hidden;margin:6px 0}.bar i{display:block}.l{background:var(--land)}.b{background:var(--bld)}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 5px 0 12px;vertical-align:-1px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pic svg,.pic img{width:100%;border-radius:8px;display:block;margin-bottom:6px}.pic .note{margin:0}ul{margin:4px 0;padding-left:1.3em}.rk{background:#1d1d1f;color:#fff;border-radius:12px;padding:3px 10px;font-size:13px;margin-right:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.photo{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:120px;height:100%;border-radius:8px;background:#1d1d1f;color:#fff;text-decoration:none}.photo b{font-size:17px}.photo span{font-size:12px;opacity:.8}.pic img{width:100%;border-radius:8px;display:block;margin-bottom:6px}ul{margin:4px 0;padding-left:1.3em}.rk{background:#1d1d1f;color:#fff;border-radius:12px;padding:3px 10px;font-size:13px;margin-right:10px}
 .split{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.split div{background:#f4f4f2;border-radius:8px;padding:10px 12px}.split span,.split b,.split small{display:block}.split span{font-size:13px}.split b{font-size:19px}
 .btn{display:inline-block;background:#1d1d1f;color:#fff;text-decoration:none;padding:9px 16px;border-radius:8px;font-size:14px}@media(max-width:640px){.two,.split{grid-template-columns:1fr}.card{padding:16px 14px}.kv td{overflow-wrap:anywhere}}"""
 out = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>中古7件の土地と建物の内訳・値下がりの比較</title><style>{CSS}</style></head><body>
-<header><p class="note"><a href="chuko.html">← 中古住宅の記録に戻る</a></p><h1>中古7件の土地と建物の内訳・値下がりの比較</h1><p>木更津・袖ケ浦・富津の中古住宅7件（掲載中{len(live)}件・終了{len(gone)}件）を、{Y}年{MO}月22日のSUUMOの情報で比べました。広告に内訳は載っていないため、土地と建物の金額は周辺の地価から出した仮説です。</p></header><main>
+<header><p class="note"><a href="chuko.html">← 中古住宅の記録に戻る</a>　<a href="shisan/">資産価値高めの千葉県の家（4,000万円以下）→</a></p><h1>中古7件の土地と建物の内訳・値下がりの比較</h1><p>木更津・袖ケ浦・富津の中古住宅7件（掲載中{len(live)}件・終了{len(gone)}件）を、{Y}年{MO}月22日のSUUMOの情報で比べました。広告に内訳は載っていないため、土地と建物の金額は周辺の地価から出した仮説です。</p></header><main>
 <div class="ans"><p><b>いちばん値下がりしにくそうなのは、{e(top["name"])}（{top["price"]:,}万円）です。</b>10年後の見立ては約{r10(top["f"][0])}万円（−{top["rate"]*100:.0f}%）です。</p>
 <p>2位の{e(sec["name"])}（−{sec["rate"]*100:.0f}%）とは僅差で、誤差の範囲です。土地の割合は{e(sec["name"])}のほうが高く（{sec["share"]*100:.0f}%と{top["share"]*100:.0f}%）、{e(top["name"])}は建物が広い分だけ上回ります。さらに、売主から直接買えるので仲介手数料もかかりません（この計算の外）。</p>
 <p>場所で見ても千束台がいちばん強く、3位以下とは差があります。金谷は、住宅としては最も値下がりしやすい見立てです。</p>
@@ -146,7 +133,7 @@ out = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name=
 <li><b>10年後の土地</b>：千束台は+10%、金谷は−15%、ほかは横ばいと置いた。</li><li><b>入れていないもの</b>：仲介手数料・税金・修理費・物価の上昇・宿としての収入。</li></ul>
 <p>坪単価・建築費・10年後の土地の変化は、どれも仮の数字です。不動産会社の査定や鑑定ではないので、金額そのものより物件どうしの順番を見る資料として使ってください。</p>
 <h2>出典</h2><ul>{"".join(f'<li><a href="{u}">{e(t)}</a></li>' for t, u in D["sources"])}<li>物件の情報と周辺の売出価格：SUUMO（2026年12月22日に確認）</li></ul>
-<p class="note">地価は民間の集計サイトの値で、国土交通省の原データとは照合していません。{"手元用のページです。写真はSUUMOの広告のものなので、公開しないでください。" if PH else "広告の写真は転載せず、外観の略図と特徴を載せています。"}</p></main></body></html>"""
+<p class="note">地価は民間の集計サイトの値で、国土交通省の原データとは照合していません。{"手元用のページです。写真はSUUMOの広告のものなので、公開しないでください。" if PH else "広告の写真は他の会社の著作物なので転載せず、SUUMOへのリンクにしています。"}</p></main></body></html>"""
 dst = sys.argv[3] if PH else os.path.join(PUB, "hikaku.html")
 open(dst, "w", encoding="utf-8").write(out); print(dst)
 for x in live: print(x["name"], x["price"], "土地", round(x["L"]), "建物", round(x["B"]), "今の理論値", round(x["now"]), "10年後", [round(v) for v in x["f"]], f'{x["rate"]:.1%}', f'{x["share"]:.0%}')
