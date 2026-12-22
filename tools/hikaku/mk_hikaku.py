@@ -22,6 +22,7 @@ def calc(x):
     x.update(tsubo=t, L=mid, Llo=lo, Lhi=hi, B=x["price"] - mid, now=mid + bval(x, 0, c[1]), f=f,
              drop=x["price"] - f[0], rate=(x["price"] - f[0]) / x["price"], share=mid / x["price"])
 
+off = lambda x: f'{round((x["price"] / x["fair"] - 1) * 100):+d}%'.replace('-', '−')
 r10 = lambda v: f"{round(v / 10) * 10:,}"
 live = [x for x in D["items"] if x["status"] == "掲載中" or "price" in x]
 for x in live: calc(x)
@@ -42,16 +43,16 @@ ul = lambda a: "<ul>" + "".join(f"<li>{e(s)}</li>" for s in a) + "</ul>"
 bar = lambda x: (f'<div class="bar"><i class="l" style="width:{x["share"]*100:.1f}%"></i><i class="b" style="width:{100-x["share"]*100:.1f}%"></i></div>')
 top, sec = live[0], live[1]
 
-rows = "".join(f'<tr><td>{i}</td><th><a href="#{x["id"]}">{e(x["name"])}</a></th><td class="n">{x["price"]:,}</td><td class="n">{r10(x["L"])}</td><td class="n">{r10(x["B"])}</td>'
+rows = "".join(f'<tr><td>{i}</td><th><a href="#{x["id"]}">{e(x["name"])}</a></th><td class="n">{x["price"]:,}</td><td class="n"><b>{off(x)}</b><br><span class="note">相場 {r10(x["fair"])}</span></td><td class="n">{r10(x["L"])}</td><td class="n">{r10(x["B"])}</td>'
   f'<td class="w">{bar(x)}<span class="note">土地 {x["share"]*100:.0f}%</span></td><td class="n">{r10(x["f"][0])}<br><span class="note">{r10(x["f"][1])}〜{r10(x["f"][2])}</span></td><td class="n"><b>−{x["rate"]*100:.0f}%</b></td><td class="c">{x["loc"]}</td></tr>' for i, x in enumerate(live, 1))
-rows += "".join(f'<tr><td>−</td><th><a href="#{x["id"]}">{e(x["name"])}</a></th><td colspan="7">公開終了のため、データ取得不可</td></tr>' for x in gone)
+rows += "".join(f'<tr><td>−</td><th><a href="#{x["id"]}">{e(x["name"])}</a></th><td colspan="8">公開終了のため、データ取得不可</td></tr>' for x in gone)
 
 cards = ""
 for i, x in enumerate(live, 1):
     kv = [("価格", f'{x["price"]:,}万円'), ("土地", f'{x["land"]}㎡（{x["tsubo"]:.1f}坪）'), ("建物", f'{x["bldg"]}㎡（{x["bldg"]/T:.1f}坪）・{x["layout"]}'), ("築年月", x["built"].replace("-", "年") .replace("年0", "年") + "月"),
           ("場所", x["full"] + "・" + x["access"]), ("用途地域・建ぺい/容積", x["zone"]), ("設備", x["infra"]), ("状態", f'{x["status"]}（{x["last_seen"]}に確認）')]
     cards += (f'<section class="card" id="{x["id"]}"><h3><span class="rk">{i}位</span>{e(x["full"])}　{x["price"]:,}万円</h3><div class="two"><div class="pic">{pic(x)}</div><div><h4>外観の特徴</h4>{ul(x["look"])}</div></div>'
-      f'<div class="split"><div><span>土地</span><b>約{r10(x["L"])}万円</b><small>{r10(x["Llo"])}〜{r10(x["Lhi"])}万円</small></div><div><span>建物</span><b>約{r10(x["B"])}万円</b><small>{r10(x["price"]-x["Lhi"])}〜{r10(x["price"]-x["Llo"])}万円</small></div>'
+      f'<div class="split four"><div><span>相場との差</span><b>{off(x)}（{"ほぼ相場並み" if abs(x["price"] / x["fair"] - 1) < 0.12 else "割高" if x["price"] > x["fair"] else "割安"}）</b><small>同じ条件の相場 約{r10(x["fair"])}万円</small></div><div><span>土地</span><b>約{r10(x["L"])}万円</b><small>{r10(x["Llo"])}〜{r10(x["Lhi"])}万円</small></div><div><span>建物</span><b>約{r10(x["B"])}万円</b><small>{r10(x["price"]-x["Lhi"])}〜{r10(x["price"]-x["Llo"])}万円</small></div>'
       f'<div><span>10年後の見立て</span><b>約{r10(x["f"][0])}万円</b><small>今より約{r10(x["drop"])}万円下がる</small></div></div>{bar(x)}'
       f'<p><b>土地の根拠</b>：{e(x["basis"])}坪{x["land_unit"][1]}万円 × {x["tsubo"]:.1f}坪で計算。</p>'
       f'<div class="two"><div><h4>値下がりしにくい点</h4>{ul(x["good"])}</div><div><h4>値下がりしやすい点</h4>{ul(x["bad"])}</div></div><h4>買う前に聞くこと</h4>{ul(x["ask"])}'
@@ -113,22 +114,23 @@ header,main{max-width:1100px;margin:auto;padding:0 20px}header{padding-top:40px}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:14px;border:1px solid var(--line)}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}tr:first-child>th,.kv th{background:#f4f4f2}.main{min-width:900px}.cmp{min-width:680px}.n{text-align:right;white-space:nowrap}.c{text-align:center}.w{width:150px}.kv th{width:28%}.kv{margin-top:14px}
 .bar{display:flex;gap:2px;height:12px;border-radius:4px;overflow:hidden;margin:6px 0}.bar i{display:block}.l{background:var(--land)}.b{background:var(--bld)}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 5px 0 12px;vertical-align:-1px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.photo{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:120px;height:100%;border-radius:8px;background:#1d1d1f;color:#fff;text-decoration:none}.photo b{font-size:17px}.photo span{font-size:12px;opacity:.8}.pic img{width:100%;border-radius:8px;display:block;margin-bottom:6px}ul{margin:4px 0;padding-left:1.3em}.rk{background:#1d1d1f;color:#fff;border-radius:12px;padding:3px 10px;font-size:13px;margin-right:10px}
-.split{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.split div{background:#f4f4f2;border-radius:8px;padding:10px 12px}.split span,.split b,.split small{display:block}.split span{font-size:13px}.split b{font-size:19px}
-.btn{display:inline-block;background:#1d1d1f;color:#fff;text-decoration:none;padding:9px 16px;border-radius:8px;font-size:14px}@media(max-width:640px){.two,.split{grid-template-columns:1fr}.card{padding:16px 14px}.kv td{overflow-wrap:anywhere}}"""
-out = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>中古7件の土地と建物の内訳・値下がりの比較</title><style>{CSS}</style></head><body>
-<header><p class="note"><a href="chuko.html">← 中古住宅の記録に戻る</a>　<a href="shisan/">資産価値高めの千葉県の家（4,000万円以下）→</a></p><h1>中古7件の土地と建物の内訳・値下がりの比較</h1><p>木更津・袖ケ浦・富津の中古住宅7件（掲載中{len(live)}件・終了{len(gone)}件）を、{Y}年{MO}月22日のSUUMOの情報で比べました。広告に内訳は載っていないため、土地と建物の金額は周辺の地価から出した仮説です。</p></header><main>
+.split{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.split.four{grid-template-columns:1.35fr 1fr 1fr 1fr}.split div{background:#f4f4f2;border-radius:8px;padding:10px 12px}.split span,.split b,.split small{display:block}.split span{font-size:13px}.split b{font-size:19px}
+.tabs{display:flex;gap:8px;margin:14px 0 22px}.tabs a{flex:1;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;line-height:1.5}.tabs a span{display:block;font-weight:400;font-size:12px;color:var(--sub)}.tabs a.on{background:#1d1d1f;color:#fff;border-color:#1d1d1f}.tabs a.on span{color:#d2d2d7}@media(max-width:640px){.two,.split{grid-template-columns:1fr}.split.four{grid-template-columns:1fr 1fr}.split b{font-size:17px}.tabs{flex-direction:column}.card{padding:16px 14px}.kv td{overflow-wrap:anywhere}}"""
+out = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>吉永が見た目でピックアップした家（中古7件の比較）</title><style>{CSS}</style></head><body>
+<header><p class="note"><a href="./">← トップに戻る</a></p><nav class="tabs"><a class="on" aria-current="page" href="hikaku.html">吉永が見た目でピックアップした家<span>木更津・袖ケ浦・富津の中古7件</span></a><a href="shisan/">Claude Codeがリサーチした家<span>千葉県全体から、コスパと資産価値で選んだ10件</span></a></nav><h1>吉永が見た目でピックアップした家<br>中古7件の相場との差・値下がりの比較</h1><p>木更津・袖ケ浦・富津の中古住宅7件（掲載中{len(live)}件・終了{len(gone)}件）を、{Y}年{MO}月22日のSUUMOの情報で比べました。広告に内訳は載っていないため、土地と建物の金額は周辺の地価から出した仮説です。</p></header><main>
 <div class="ans"><p><b>いちばん値下がりしにくそうなのは、{e(top["name"])}（{top["price"]:,}万円）です。</b>10年後の見立ては約{r10(top["f"][0])}万円（−{top["rate"]*100:.0f}%）です。</p>
 <p>2位の{e(sec["name"])}（−{sec["rate"]*100:.0f}%）とは僅差で、誤差の範囲です。土地の割合は{e(sec["name"])}のほうが高く（{sec["share"]*100:.0f}%と{top["share"]*100:.0f}%）、{e(top["name"])}は建物が広い分だけ上回ります。さらに、売主から直接買えるので仲介手数料もかかりません（この計算の外）。</p>
+<p><b>相場と比べると、掲載中の{len(live)}件はどれも高めです。</b>千束台の2件（{off(top)}・{off(sec)}）は誤差の範囲で、ほぼ相場並みです。大久保6丁目（{off(next(x for x in live if x["id"] == "okubo6"))}）は割高がはっきりしています。</p>
 <p>場所で見ても千束台がいちばん強く、3位以下とは差があります。金谷は、住宅としては最も値下がりしやすい見立てです。</p>
 <p>新築の計画の家と比べると、費用は中古のほうが安上がりです（<a href="#shinchiku">備考：新築で建てる場合とどちらが得か</a>）。</p></div>
 <h2>7件の比較</h2><p class="note">単位は万円。10年後の値下がりが小さい順。10年後の欄の下段は、低めと高めの見立て。<span class="key"><i class="l"></i>土地<i class="b"></i>建物</span></p>
-<div class="scroll"><table class="main"><tr><th>順位</th><th>物件</th><th>価格</th><th>土地</th><th>建物</th><th>内訳</th><th>10年後</th><th>値下がり</th><th>場所</th></tr>{rows}</table></div>
-<p class="note">「建物」は、価格から土地を引いた残りです。眺め・設備・売主の上乗せ分も含みます。</p>
+<div class="scroll"><table class="main"><tr><th>順位</th><th>物件</th><th>価格</th><th>相場との差</th><th>土地</th><th>建物</th><th>内訳</th><th>10年後</th><th>値下がり</th><th>場所</th></tr>{rows}</table></div>
+<p class="note">「相場との差」は、場所・広さ・築年・駅からの時間が同じ家の売出価格と比べて、何%高い（＋）か安い（−）か。12%くらいまでの差は誤差の範囲です。デザイン・眺め・宿としての価値は相場に入らないので、凝った家ほど＋が大きく出ます。金谷は海の眺めと宿の実績が売りなので、この数字だけで割高とは決められません。</p><p class="note">「建物」は、価格から土地を引いた残りです。眺め・設備・売主の上乗せ分も含みます。</p>
 <h2>値下がりしにくい場所の順</h2>{tbl(["順", "場所", "基準地価（2026年）", "前年比", "市の人口（2020→2050年）", "見立て"], D["areas"])}
 <h2>物件ごとの内容</h2>{cards}
 {shin()}
 <h2>災害リスク</h2>{tbl(["物件", "標高", "土砂災害の警戒区域", "浸水（洪水・高潮・津波）"], D["hazard"])}<p class="note">SUUMOの地図の位置で調べました。実際の敷地とは数百mずれることがあるので、買う前に正確な住所で確かめてください。</p>
-<h2>計算のしかた</h2><ul><li><b>土地</b>：近くの基準地価・公示地価と、売地の売出価格から坪単価を決め、面積を掛けた。</li><li><b>今の建物</b>：価格 − 土地。</li>
+<h2>計算のしかた</h2><ul><li><b>同じ条件の相場</b>：千葉県で売出中の4,000万円以下の一戸建て約4,700件から計算した（Claude Codeがリサーチした家と同じ計算式）。成約価格ではない。のぞみ野のガレージは床面積の半分だけ数えた。</li><li><b>土地</b>：近くの基準地価・公示地価と、売地の売出価格から坪単価を決め、面積を掛けた。</li><li><b>今の建物</b>：価格 − 土地。</li>
 <li><b>10年後の建物</b>：同じ家を今建てる費用を坪{M["cost"][1]}万円（低め{M["cost"][0]}・高め{M["cost"][2]}）と置き、{M["life"]}年で1割まで下がるとした。ガレージは半額で計算。</li>
 <li><b>10年後の土地</b>：千束台は+10%、金谷は−15%、ほかは横ばいと置いた。</li><li><b>入れていないもの</b>：仲介手数料・税金・修理費・物価の上昇・宿としての収入。</li></ul>
 <p>坪単価・建築費・10年後の土地の変化は、どれも仮の数字です。不動産会社の査定や鑑定ではないので、金額そのものより物件どうしの順番を見る資料として使ってください。</p>
