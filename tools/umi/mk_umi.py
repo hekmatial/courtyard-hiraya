@@ -79,7 +79,7 @@ EXCL = [["南房総市千倉町瀬戸", "680万円", "海が見える平屋だ�
 a, b = by["22213600"], by["22462961"]; al = lambda x: f'<a href="#n{x["nc"]}">{e(x["name"])}</a>'
 photo_n = sum(x["view_photo"] for x in I)
 out = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>海が見える千葉県の家（4,000万円以下）と南海トラフの津波</title><style>{CSS}</style></head><body>
-<header><p class="note"><a href="../index.html">← トップに戻る</a></p><nav class="tabs"><a href="../hikaku.html">吉永が見た目でピックアップした家<span>木更津・袖ケ浦・富津の中古7件</span></a><a href="../shisan/">Claude Codeがリサーチした家<span>千葉県全体から選んだ20件（価格帯ごとに10件）</span></a><a class="on" aria-current="page" href="./">海が見える家と津波<span>4,000万円以下の25軒を判定</span></a></nav>
+<header><p class="note"><a href="../index.html">← トップに戻る</a></p><nav class="tabs"><a href="../hikaku.html">吉永が見た目でピックアップした家<span>木更津・袖ケ浦・富津の中古7件</span></a><a href="../shisan/">Claude Codeがリサーチした家<span>千葉県全体から選んだ20件（価格帯ごとに10件）</span></a><a class="on" aria-current="page" href="./">海が見える家と津波<span>4,000万円以下の千葉25軒・神奈川43軒</span></a></nav><nav class="band" aria-label="県"><a class="on" aria-current="page" href="./">千葉県（25軒）</a><a href="kanagawa.html">神奈川県（43軒）</a></nav>
 <h1>海が見える千葉県の家（4,000万円以下）<br>津波と災害の安全順</h1><p>SUUMOに2026年12月23日時点で載っている4,000万円以下の一戸建てから、広告に「海が見える」とある25軒を選び、津波や土砂災害の危険を1軒ずつ調べて、安全な順に並べました。判定は、国と県の公表資料からの見立て（仮説）です。</p></header><main>
 <div class="ans"><p><b>25軒のうち{n[0]+n[1]}軒は、南海トラフの津波が届かない見込みです。</b>{n[3]}軒は届くおそれがあり、残りの{n[2]}軒は境目か、場所の確認が必要です。</p>
 <p>津波と、土砂・高潮・洪水・揺れをまとめて見た安全の1位は{lk(b)}（{man(b["price"])}・標高約90m）です。ただし<b>建築確認の申請どおりに建てていないため、ローンが使えません</b>。</p>

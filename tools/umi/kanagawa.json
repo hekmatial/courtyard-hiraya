@@ -1,0 +1,2404 @@
+{
+ "items": [
+  {
+   "nc": "22367793",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_22367793/",
+   "name": "横須賀市小原台",
+   "city": "横須賀市",
+   "price": 1680,
+   "new": false,
+   "built": "1986-11",
+   "land": 112.6,
+   "bldg": 80.76,
+   "layout": "4DK",
+   "station": "浦賀駅 バス10分停歩11分",
+   "sea": 856,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約540m離れている）",
+   "elev": 34,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約34mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。2階のバルコニーから遠くに",
+   "view_photo": true,
+   "fair": 1296,
+   "diff": 0.296,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     20,
+     "急な斜面の区域まで約100m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約800m"
+    ],
+    "yure": [
+     10,
+     "31%"
+    ],
+    "tate": [
+     6,
+     "1986年築"
+    ],
+    "pen": 0
+   },
+   "pts": 46,
+   "rank": 1,
+   "card": true,
+   "photo": [
+    "0021",
+    "0023"
+   ],
+   "good": [
+    "土砂・高潮・津波のどの区域からも約100m以上離れていて、43軒の中で災害の点がいちばん高い",
+    "2階のバルコニーから、南側の街の向こうに海が見える",
+    "すべての窓が二重サッシ。約5年前に浴室・トイレ・洗面台を直している",
+    "地下車庫が1台分ある"
+   ],
+   "bad": [
+    "計算した相場より約3割高い（誤差は2割ほどある）",
+    "1986年築で、今の耐震基準（2000年）より前の家",
+    "浦賀駅からバス10分と徒歩11分で、駅は遠い",
+    "宅地が道路より高く、玄関まで階段がある"
+   ],
+   "ask": [
+    "擁壁と地下車庫の点検の記録",
+    "耐震診断と、屋根・外壁を直した時期",
+    "値引きの余地"
+   ]
+  },
+  {
+   "nc": "22104208",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_miura/nc_22104208/",
+   "name": "三浦市三崎町小網代",
+   "city": "三浦市",
+   "price": 2580,
+   "new": false,
+   "built": "2001-12",
+   "land": 211.9,
+   "bldg": 88.72,
+   "layout": "4LDK+S(納戸)",
+   "station": "三崎口駅 バス6分停歩3分",
+   "sea": 944,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約470m離れている）",
+   "elev": 85,
+   "elev_sure": true,
+   "nankai_max": 6,
+   "nankai_1m": 29,
+   "kmax": 24.9,
+   "kt": 7,
+   "why": "県の最大の想定でも区域の外。標高は約85mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。高台から、屋根の向こうに遠く",
+   "view_photo": true,
+   "fair": 2174,
+   "diff": 0.187,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約40m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約850m"
+    ],
+    "yure": [
+     7,
+     "42%"
+    ],
+    "tate": [
+     10,
+     "2001年築"
+    ],
+    "pen": 0
+   },
+   "pts": 41,
+   "rank": 2,
+   "card": true,
+   "photo": [
+    "0002",
+    "0007"
+   ],
+   "good": [
+    "標高は約85mで、津波の区域から約470m離れている",
+    "2001年築で、今の耐震基準を満たす時期の家",
+    "土地は約64坪で、車を3台止められる",
+    "バス停まで徒歩3分。三崎口駅は始発駅"
+   ],
+   "bad": [
+    "海は遠くに見える程度",
+    "相場より約2割高い（誤差の範囲に近い）",
+    "浄化槽とプロパンガスなので、毎月の費用が都市部より高くなりやすい",
+    "高台で風が強く当たりやすい"
+   ],
+   "ask": [
+    "屋根と外壁を直した時期",
+    "浄化槽の点検の費用",
+    "同じ家が2つの会社から出ているので、窓口ごとの条件"
+   ]
+  },
+  {
+   "nc": "22396274",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_odawara/nc_22396274/",
+   "name": "小田原市中村原",
+   "city": "小田原市",
+   "price": 1330,
+   "new": false,
+   "built": "1996-01",
+   "land": 123.36,
+   "bldg": 127.05,
+   "layout": "4LDK",
+   "station": "二宮駅 徒歩34分",
+   "sea": 770,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約150m離れている）",
+   "elev": 20,
+   "elev_sure": false,
+   "nankai_max": 4,
+   "nankai_1m": 27,
+   "kmax": 12.0,
+   "kt": 2,
+   "why": "県の最大の想定でも区域の外。標高は約20mで、市町の最大の高さ（4m）よりずっと高い",
+   "view": "写真で確認。2階から遠くに",
+   "view_photo": true,
+   "fair": 2201,
+   "diff": -0.396,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     20,
+     "急な斜面の区域まで約220m"
+    ],
+    "mizu": [
+     10,
+     "洪水の区域まで約130m"
+    ],
+    "yure": [
+     4,
+     "63%"
+    ],
+    "tate": [
+     6,
+     "1996年築"
+    ],
+    "pen": 0
+   },
+   "pts": 40,
+   "rank": 3,
+   "card": true,
+   "photo": [
+    "0001",
+    "0015"
+   ],
+   "good": [
+    "1,330万円で、相場より約4割安い",
+    "4LDKで約38坪と広い。2023年10月に外壁と屋根を直している",
+    "土砂の区域から約220m離れている"
+   ],
+   "bad": [
+    "強い揺れにあう確率が63%で、43軒の中でいちばん高い",
+    "広告に「売主の契約不適合責任免責」とある。買った後に欠陥が見つかっても、売主に直してもらえない",
+    "二宮駅から徒歩34分。車が必須",
+    "標高は約20mで、上位の中では低い"
+   ],
+   "ask": [
+    "耐震診断の結果。地盤の調査をしているか",
+    "雨漏り・シロアリの点検を買う前にできるか",
+    "安い理由"
+   ]
+  },
+  {
+   "nc": "21517731",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_nakagun/nc_21517731/",
+   "name": "大磯町石神台3",
+   "city": "大磯町",
+   "price": 1450,
+   "new": false,
+   "built": "1989-04",
+   "land": 185.8,
+   "bldg": 112.2,
+   "layout": "3LDK+S(納戸)",
+   "station": "二宮駅 バス7分停歩3分",
+   "sea": 1411,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約1.3km離れている）",
+   "elev": 73,
+   "elev_sure": false,
+   "nankai_max": 4,
+   "nankai_1m": 29,
+   "kmax": 17.1,
+   "kt": 3,
+   "why": "県の最大の想定でも区域の外。標高は約73mで、市町の最大の高さ（4m）よりずっと高い",
+   "view": "写真で確認。屋根の間から少し",
+   "view_photo": true,
+   "fair": 2237,
+   "diff": -0.352,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約90m"
+    ],
+    "mizu": [
+     10,
+     "洪水の区域まで約920m"
+    ],
+    "yure": [
+     10,
+     "30%"
+    ],
+    "tate": [
+     6,
+     "1989年築"
+    ],
+    "pen": 0
+   },
+   "pts": 40,
+   "rank": 4,
+   "card": true,
+   "photo": [
+    "0001",
+    "0019"
+   ],
+   "good": [
+    "標高は約73mで、津波の区域から1km以上離れている",
+    "1,450万円で、相場より約35%安い。土地は約56坪",
+    "強い揺れにあう確率が30%と低い",
+    "キッチンと浴室は直してある"
+   ],
+   "bad": [
+    "海まで約1.4kmあり、見えるのは屋根の間から少し",
+    "1989年築で、屋根や外壁を直した記録が広告にない",
+    "二宮駅からバス7分",
+    "建築協定があり、建て替えや増築に決まりがある"
+   ],
+   "ask": [
+    "建築協定の中身",
+    "屋根・外壁・給湯器を直した時期",
+    "引き渡しの時期（広告では「相談」）"
+   ]
+  },
+  {
+   "nc": "21324281",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_21324281/",
+   "name": "横須賀市追浜東町1",
+   "city": "横須賀市",
+   "price": 1499,
+   "new": false,
+   "built": "1998-09",
+   "land": 66.0,
+   "bldg": 91.38,
+   "layout": "3LDK",
+   "station": "追浜駅 バス9分停歩5分",
+   "sea": 567,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約360m離れている）",
+   "elev": 59,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約59mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。高台から、工場の向こうに東京湾",
+   "view_photo": true,
+   "fair": 1709,
+   "diff": -0.123,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約50m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約420m"
+    ],
+    "yure": [
+     10,
+     "31%"
+    ],
+    "tate": [
+     6,
+     "1998年築"
+    ],
+    "pen": 0
+   },
+   "pts": 40,
+   "rank": 5,
+   "card": true,
+   "photo": [
+    "0046",
+    "0049"
+   ],
+   "good": [
+    "1,499万円で、2026年5月に水回り・内装・外壁・屋根を直している",
+    "標高は約59mで、津波の区域から約360m離れている",
+    "別の会社の広告の写真では、工場の向こうに東京湾が見える"
+   ],
+   "bad": [
+    "斜面に建っていて、地下扱いの部屋がある。擁壁と基礎の状態が大事",
+    "前の道が幅2mしかなく、車が入れるか、建て替えられるかの確認が必要",
+    "土地は約20坪と狭い",
+    "追浜駅からバス9分と徒歩5分"
+   ],
+   "ask": [
+    "再建築できるか、道路の種類は何か",
+    "車を止める場所と、入れる車の大きさ",
+    "斜面側の擁壁と基礎の点検の記録",
+    "5つの広告が出ているので、窓口ごとの条件"
+   ]
+  },
+  {
+   "nc": "79058093",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_79058093/",
+   "name": "横須賀市長沢3",
+   "city": "横須賀市",
+   "price": 1490,
+   "new": false,
+   "built": "1996-01",
+   "land": 105.31,
+   "bldg": 80.75,
+   "layout": "4LDK",
+   "station": "YRP野比駅 徒歩10分",
+   "sea": 772,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約380m離れている）",
+   "elev": 47,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約47mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。2階から、屋根の上に少し",
+   "view_photo": true,
+   "fair": 2167,
+   "diff": -0.313,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約70m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約680m"
+    ],
+    "yure": [
+     10,
+     "34%"
+    ],
+    "tate": [
+     6,
+     "1996年築"
+    ],
+    "pen": 0
+   },
+   "pts": 40,
+   "rank": 6,
+   "card": true,
+   "photo": [
+    "0001",
+    "0009"
+   ],
+   "good": [
+    "1,490万円で、相場より約3割安い",
+    "標高は約47mで、津波の区域から約380m離れている",
+    "YRP野比駅まで徒歩10分と近い",
+    "天井の高い車も止められるカースペースがある"
+   ],
+   "bad": [
+    "建物の欠陥と設備の故障は、売主が責任を負わない条件",
+    "1996年築で、直した記録が広告にない",
+    "道路との段差があり、写真では擁壁にひびのような線が見える",
+    "海は屋根の上に少し見える程度"
+   ],
+   "ask": [
+    "擁壁の点検の記録と、直す費用",
+    "雨漏り・シロアリの点検を買う前にできるか",
+    "直す費用の見積もり"
+   ]
+  },
+  {
+   "nc": "21870372",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_miuragun/nc_21870372/",
+   "name": "葉山町一色",
+   "city": "葉山町",
+   "price": 3298,
+   "new": false,
+   "built": "1992-08",
+   "land": 205.78,
+   "bldg": 112.62,
+   "layout": "4LDK",
+   "station": "逗子駅 バス9分停歩10分",
+   "sea": 1286,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約600m離れている）",
+   "elev": 37,
+   "elev_sure": false,
+   "nankai_max": 7,
+   "nankai_1m": 32,
+   "kmax": 10.2,
+   "kt": 11,
+   "why": "県の最大の想定でも区域の外。標高は約37mで、市町の最大の高さ（7m）よりずっと高い",
+   "view": "写真で確認。山の間に、遠くわずか",
+   "view_photo": true,
+   "fair": 5225,
+   "diff": -0.369,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約30m"
+    ],
+    "mizu": [
+     10,
+     "500m以内に区域なし"
+    ],
+    "yure": [
+     10,
+     "28%"
+    ],
+    "tate": [
+     6,
+     "1992年築"
+    ],
+    "pen": 0
+   },
+   "pts": 40,
+   "rank": 7,
+   "card": true,
+   "photo": [
+    "0004",
+    "0005"
+   ],
+   "good": [
+    "2026年9月にキッチン・浴室・トイレと内装を直している",
+    "土地約62坪・建物約34坪の4LDKで、相場より約4割安い計算",
+    "標高は約37mで、津波の区域から約600m離れている",
+    "強い揺れにあう確率が28%で、43軒の中でいちばん低い"
+   ],
+   "bad": [
+    "海まで約1.3kmあり、見えるのは山の間に遠くわずか",
+    "安い理由が広告に書かれていない",
+    "逗子駅からバス9分と徒歩10分",
+    "広告の室内写真に、家具を入れた生成AIの画像がまじっている"
+   ],
+   "ask": [
+    "安い理由（道路・境界・過去の雨漏りなど）",
+    "駐車場の台数と、入れる車の大きさ",
+    "屋根と外壁を直した時期"
+   ]
+  },
+  {
+   "nc": "22281347",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_22281347/",
+   "name": "横須賀市野比3",
+   "city": "横須賀市",
+   "price": 1540,
+   "new": false,
+   "built": "1991-10",
+   "land": 134.75,
+   "bldg": 91.5,
+   "layout": "3LDK+2S(納戸)",
+   "station": "YRP野比駅 徒歩11分",
+   "sea": 296,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約150m離れている）",
+   "elev": 20,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約20mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。2階の和室から",
+   "view_photo": true,
+   "fair": 2370,
+   "diff": -0.35,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約70m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約250m"
+    ],
+    "yure": [
+     10,
+     "33%"
+    ],
+    "tate": [
+     6,
+     "1991年築"
+    ],
+    "pen": 0
+   },
+   "pts": 40,
+   "rank": 8,
+   "card": true,
+   "photo": [
+    "0001",
+    "0003"
+   ],
+   "good": [
+    "1,540万円で、相場より約35%安い",
+    "2階から海が見え、海まで約750mと広告にある",
+    "YRP野比駅まで徒歩11分",
+    "2016年に水回り、2021年に内装を直している"
+   ],
+   "bad": [
+    "津波の区域まで約150m、標高は約20mで、上位の中では海に近い",
+    "1991年築で、今の耐震基準より前の家",
+    "前の道が幅3mと狭い",
+    "屋根と外壁を直した記録が広告にない"
+   ],
+   "ask": [
+    "正確な標高",
+    "車の出し入れと、駐車できる大きさ",
+    "耐震診断と、屋根・外壁の状態"
+   ]
+  },
+  {
+   "nc": "22309536",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_22309536/",
+   "name": "横須賀市野比1（2,580万円）",
+   "city": "横須賀市",
+   "price": 2580,
+   "new": false,
+   "built": "2004-04",
+   "land": 114.39,
+   "bldg": 173.06,
+   "layout": "2LDK",
+   "station": "YRP野比駅 徒歩9分",
+   "sea": 973,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約770m離れている）",
+   "elev": 42,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約42mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。バルコニーから遠くに",
+   "view_photo": true,
+   "fair": null,
+   "diff": null,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約5m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約970m"
+    ],
+    "yure": [
+     10,
+     "33%"
+    ],
+    "tate": [
+     10,
+     "2004年築"
+    ],
+    "pen": 0
+   },
+   "pts": 38,
+   "rank": 9,
+   "card": true,
+   "photo": [
+    "0003",
+    "0001"
+   ],
+   "good": [
+    "2004年築で、今の耐震基準を満たす時期の家",
+    "標高は約42mで、津波の区域から約770m離れている",
+    "YRP野比駅まで徒歩9分。車庫つきの3階建て"
+   ],
+   "bad": [
+    "広告に「告知事項有」とある。買う人に伝えるべき事情があるという意味だが、中身は書かれていない",
+    "建物の欠陥は売主が責任を負わない条件",
+    "雨水と下水の管が隣の土地を通っている",
+    "印の位置は、急な斜面の区域まで約5m"
+   ],
+   "ask": [
+    "告知事項の中身（最初に聞く）",
+    "隣の土地を通る管について、書面の約束があるか",
+    "急な斜面の区域に入っているか"
+   ]
+  },
+  {
+   "nc": "22384056",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_22384056/",
+   "name": "横須賀市鴨居2（2,380万円）",
+   "city": "横須賀市",
+   "price": 2380,
+   "new": false,
+   "built": "2005-03",
+   "land": 129.56,
+   "bldg": 114.26,
+   "layout": "4LDK+S(納戸)",
+   "station": "浦賀駅 バス4分停歩8分",
+   "sea": 298,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約180m離れている）",
+   "elev": 34,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約34mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。2階から屋根ごしに",
+   "view_photo": true,
+   "fair": 2507,
+   "diff": -0.05,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約25m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約190m"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     10,
+     "2005年築"
+    ],
+    "pen": 0
+   },
+   "pts": 38,
+   "rank": 10,
+   "card": true,
+   "photo": [
+    "0003",
+    "0005"
+   ],
+   "good": [
+    "三井ホームが建てた2005年築の注文住宅",
+    "標高は約34mで、津波の区域から約180m離れている",
+    "4LDK＋書斎で約35坪。計算した相場とほぼ同じ値段"
+   ],
+   "bad": [
+    "写真では外壁の汚れと、伸びた庭の草が目立つ。直す費用がかかりそう",
+    "海は屋根ごしに見える程度",
+    "急な斜面の区域まで約25m",
+    "同じ町内にもっと安い1,480万円の家がある"
+   ],
+   "ask": [
+    "外壁・屋根の状態と、直す費用の見積もり",
+    "いつから空き家か",
+    "駐車場の台数"
+   ]
+  },
+  {
+   "nc": "22072524",
+   "url": "https://suumo.jp/ikkodate/kanagawa/sc_yokosuka/nc_22072524/",
+   "name": "横須賀市野比2（新築）",
+   "city": "横須賀市",
+   "price": 3680,
+   "new": true,
+   "built": "2026-12",
+   "land": 99.71,
+   "bldg": 79.48,
+   "layout": "3LDK",
+   "station": "YRP野比駅 徒歩8分",
+   "sea": 434,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約230m離れている）",
+   "elev": 26,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約26mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "広告の文だけ。別の会社の広告に「バルコニーからちょこっと」とある",
+   "view_photo": false,
+   "fair": 3370,
+   "diff": 0.092,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約5m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約380m"
+    ],
+    "yure": [
+     10,
+     "34%"
+    ],
+    "tate": [
+     10,
+     "新築"
+    ],
+    "pen": 0
+   },
+   "pts": 38,
+   "rank": 11,
+   "card": false
+  },
+  {
+   "nc": "79049408",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_miura/nc_79049408/",
+   "name": "三浦市城山町",
+   "city": "三浦市",
+   "price": 3980,
+   "new": false,
+   "built": "1987-03",
+   "land": 341.81,
+   "bldg": 170.94,
+   "layout": "6LDK",
+   "station": "三崎口駅 バス13分停歩4分",
+   "sea": 380,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約160m離れている）",
+   "elev": 31,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 29,
+   "kmax": 24.9,
+   "kt": 7,
+   "why": "県の最大の想定でも区域の外。標高は約31mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。2階から入り江が広く",
+   "view_photo": true,
+   "fair": 2722,
+   "diff": 0.462,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約90m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約360m"
+    ],
+    "yure": [
+     7,
+     "48%"
+    ],
+    "tate": [
+     6,
+     "1987年築"
+    ],
+    "pen": 0
+   },
+   "pts": 37,
+   "rank": 12,
+   "card": false
+  },
+  {
+   "nc": "21373382",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_21373382/",
+   "name": "横須賀市鴨居2（1,480万円）",
+   "city": "横須賀市",
+   "price": 1480,
+   "new": false,
+   "built": "2000-05",
+   "land": 185.1,
+   "bldg": 82.8,
+   "layout": "4LDK",
+   "station": "浦賀駅 車2.1km",
+   "sea": 298,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約180m離れている）",
+   "elev": 34,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約34mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。2階から屋根ごしに少し",
+   "view_photo": true,
+   "fair": 1830,
+   "diff": -0.191,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約25m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約190m"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     6,
+     "2000年築"
+    ],
+    "pen": 0
+   },
+   "pts": 34,
+   "rank": 13,
+   "card": false
+  },
+  {
+   "nc": "20287454",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_20287454/",
+   "name": "横須賀市鴨居3",
+   "city": "横須賀市",
+   "price": 1980,
+   "new": false,
+   "built": "1987-08",
+   "land": 222.49,
+   "bldg": 107.66,
+   "layout": "4LDK",
+   "station": "浦賀駅 バス10分停歩4分",
+   "sea": 546,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約210m離れている）",
+   "elev": 24,
+   "elev_sure": true,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約24mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。2階から屋根の間に少し",
+   "view_photo": true,
+   "fair": 1866,
+   "diff": 0.061,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約15m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約480m"
+    ],
+    "yure": [
+     10,
+     "33%"
+    ],
+    "tate": [
+     6,
+     "1987年築"
+    ],
+    "pen": 0
+   },
+   "pts": 34,
+   "rank": 14,
+   "card": false
+  },
+  {
+   "nc": "20097299",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_ashigarashimogun/nc_20097299/",
+   "name": "湯河原町吉浜（2,600万円）",
+   "city": "湯河原町",
+   "price": 2600,
+   "new": false,
+   "built": "1988-11",
+   "land": 640.83,
+   "bldg": 154.99,
+   "layout": "4LDK+S(納戸)",
+   "station": "湯河原駅 車2.7km",
+   "sea": 674,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約380m離れている）",
+   "elev": 45,
+   "elev_sure": false,
+   "nankai_max": 5,
+   "nankai_1m": 27,
+   "kmax": 13.3,
+   "kt": 6,
+   "why": "県の最大の想定でも区域の外。標高は約45mで、市町の最大の高さ（5m）よりずっと高い",
+   "view": "写真で確認。浴室と部屋から遠くに",
+   "view_photo": true,
+   "fair": null,
+   "diff": null,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約10m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約590m"
+    ],
+    "yure": [
+     7,
+     "38%"
+    ],
+    "tate": [
+     6,
+     "1988年築"
+    ],
+    "pen": 0
+   },
+   "pts": 31,
+   "rank": 15,
+   "card": false
+  },
+  {
+   "nc": "22110209",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_22110209/",
+   "name": "横須賀市桜が丘1",
+   "city": "横須賀市",
+   "price": 2998,
+   "new": false,
+   "built": "1980-03",
+   "land": 202.49,
+   "bldg": 108.47,
+   "layout": "4LDK",
+   "station": "馬堀海岸駅 徒歩13分",
+   "sea": 828,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約340m離れている）",
+   "elev": 29,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約29mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。2階から屋根ごしに東京湾",
+   "view_photo": true,
+   "fair": 2530,
+   "diff": 0.185,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約25m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約410m"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     2,
+     "1980年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 30,
+   "rank": 16,
+   "card": false
+  },
+  {
+   "nc": "76825137",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_ashigarashimogun/nc_76825137/",
+   "name": "湯河原町鍛冶屋",
+   "city": "湯河原町",
+   "price": 2980,
+   "new": false,
+   "built": "1992-02",
+   "land": 116.39,
+   "bldg": 97.48,
+   "layout": "3LDK",
+   "station": "湯河原駅 車2.2km",
+   "sea": 1273,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約920m離れている）",
+   "elev": 52,
+   "elev_sure": false,
+   "nankai_max": 5,
+   "nankai_1m": 27,
+   "kmax": 13.3,
+   "kt": 6,
+   "why": "県の最大の想定でも区域の外。標高は約52mで、市町の最大の高さ（5m）よりずっと高い",
+   "view": "写真で確認。高台から街と相模湾",
+   "view_photo": true,
+   "fair": null,
+   "diff": null,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     3,
+     "土石流の警戒区域の中（印の位置）"
+    ],
+    "mizu": [
+     10,
+     "洪水の区域まで約590m"
+    ],
+    "yure": [
+     10,
+     "34%"
+    ],
+    "tate": [
+     6,
+     "1992年築"
+    ],
+    "pen": 0
+   },
+   "pts": 29,
+   "rank": 17,
+   "card": false
+  },
+  {
+   "nc": "78595139",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_ashigarashimogun/nc_78595139/",
+   "name": "湯河原町吉浜（1,380万円）",
+   "city": "湯河原町",
+   "price": 1380,
+   "new": false,
+   "built": "1980-03",
+   "land": 134.4,
+   "bldg": 76.58,
+   "layout": "3LDK",
+   "station": "真鶴駅 徒歩18分",
+   "sea": 674,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約380m離れている）",
+   "elev": 45,
+   "elev_sure": false,
+   "nankai_max": 5,
+   "nankai_1m": 27,
+   "kmax": 13.3,
+   "kt": 6,
+   "why": "県の最大の想定でも区域の外。標高は約45mで、市町の最大の高さ（5m）よりずっと高い",
+   "view": "広告の文だけ。「2階から相模湾が一望」とある",
+   "view_photo": false,
+   "fair": null,
+   "diff": null,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約10m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約590m"
+    ],
+    "yure": [
+     7,
+     "38%"
+    ],
+    "tate": [
+     2,
+     "1980年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 27,
+   "rank": 18,
+   "card": false
+  },
+  {
+   "nc": "22246374",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_ashigarashimogun/nc_22246374/",
+   "name": "湯河原町城堀",
+   "city": "湯河原町",
+   "price": 970,
+   "new": false,
+   "built": "1984-08",
+   "land": 148.29,
+   "bldg": 93.36,
+   "layout": "4LDK",
+   "station": "湯河原駅 徒歩14分",
+   "sea": 762,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約260m離れている）",
+   "elev": 15.7,
+   "elev_sure": false,
+   "nankai_max": 5,
+   "nankai_1m": 27,
+   "kmax": 13.3,
+   "kt": 6,
+   "why": "県の最大の想定でも区域の外。標高は約16mで、市町の最大の高さ（5m）よりずっと高い",
+   "view": "写真で確認。木と屋根の間から",
+   "view_photo": true,
+   "fair": null,
+   "diff": null,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     3,
+     "土石流の警戒区域の中（印の位置）"
+    ],
+    "mizu": [
+     10,
+     "洪水の区域まで約220m"
+    ],
+    "yure": [
+     7,
+     "39%"
+    ],
+    "tate": [
+     6,
+     "1984年築"
+    ],
+    "pen": 0
+   },
+   "pts": 26,
+   "rank": 19,
+   "card": false
+  },
+  {
+   "nc": "22356345",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_22356345/",
+   "name": "横須賀市ハイランド1",
+   "city": "横須賀市",
+   "price": 2580,
+   "new": false,
+   "built": "1988-08",
+   "land": 283.09,
+   "bldg": 155.57,
+   "layout": "5LDK",
+   "station": "京急久里浜駅 バス7分停歩6分",
+   "sea": 1311,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約1.0km離れている）",
+   "elev": 113,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約113mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。高台から広く",
+   "view_photo": true,
+   "fair": 3424,
+   "diff": -0.246,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     0,
+     "広告に、敷地と建物の一部が土砂災害特別警戒区域とある"
+    ],
+    "mizu": [
+     10,
+     "500m以内に区域なし"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     6,
+     "1988年築"
+    ],
+    "pen": 0
+   },
+   "pts": 26,
+   "rank": 20,
+   "card": false
+  },
+  {
+   "nc": "21954213",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_zushi/nc_21954213/",
+   "name": "逗子市小坪7",
+   "city": "逗子市",
+   "price": 2490,
+   "new": false,
+   "built": "1991-12",
+   "land": 109.19,
+   "bldg": 118.5,
+   "layout": "4LDK",
+   "station": "逗子駅 バス15分停歩6分",
+   "sea": 875,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約400m離れている）",
+   "elev": 62,
+   "elev_sure": false,
+   "nankai_max": 9,
+   "nankai_1m": 35,
+   "kmax": 12.8,
+   "kt": 11,
+   "why": "県の最大の想定でも区域の外。標高は約62mで、市町の最大の高さ（9m）よりずっと高い",
+   "view": "広告の文だけ。「2階の和室から相模湾」とある",
+   "view_photo": false,
+   "fair": 3312,
+   "diff": -0.248,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     0,
+     "急な斜面の特別警戒区域にかかる（印の位置）"
+    ],
+    "mizu": [
+     10,
+     "500m以内に区域なし"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     6,
+     "1991年築"
+    ],
+    "pen": 0
+   },
+   "pts": 26,
+   "rank": 21,
+   "card": false
+  },
+  {
+   "nc": "21530164",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_21530164/",
+   "name": "横須賀市三春町6（1,480万円）",
+   "city": "横須賀市",
+   "price": 1480,
+   "new": false,
+   "built": "1965-04",
+   "land": 184.0,
+   "bldg": 72.72,
+   "layout": "5KK",
+   "station": "堀ノ内駅 徒歩7分",
+   "sea": 819,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約240m離れている）",
+   "elev": 50,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約50mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。猿島の方向に東京湾",
+   "view_photo": true,
+   "fair": 1646,
+   "diff": -0.101,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     3,
+     "急傾斜地崩壊危険区域の中（広告に記載）"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約320m"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     2,
+     "1965年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 25,
+   "rank": 22,
+   "card": false
+  },
+  {
+   "nc": "78940971",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_78940971/",
+   "name": "横須賀市三春町6（2,200万円）",
+   "city": "横須賀市",
+   "price": 2200,
+   "new": false,
+   "built": "1970-04",
+   "land": 174.41,
+   "bldg": 43.88,
+   "layout": "1LDK",
+   "station": "堀ノ内駅 徒歩7分",
+   "sea": 819,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約240m離れている）",
+   "elev": 50,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約50mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。猿島の方向に東京湾が広く",
+   "view_photo": true,
+   "fair": 1297,
+   "diff": 0.696,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     3,
+     "急傾斜地崩壊危険区域の中（広告に記載）"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約320m"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     2,
+     "1970年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 25,
+   "rank": 23,
+   "card": false
+  },
+  {
+   "nc": "20816128",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_20816128/",
+   "name": "横須賀市野比1（3,980万円）",
+   "city": "横須賀市",
+   "price": 3980,
+   "new": false,
+   "built": "1964-04",
+   "land": 819.35,
+   "bldg": 120.92,
+   "layout": "5DK+S(納戸)",
+   "station": "YRP野比駅 徒歩13分",
+   "sea": 973,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約770m離れている）",
+   "elev": 42,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約42mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。庭から広く",
+   "view_photo": true,
+   "fair": 3044,
+   "diff": 0.308,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     3,
+     "急傾斜地崩壊危険区域の中（広告に記載）"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約970m"
+    ],
+    "yure": [
+     10,
+     "33%"
+    ],
+    "tate": [
+     2,
+     "1964年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 25,
+   "rank": 24,
+   "card": false
+  },
+  {
+   "nc": "20146341",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_20146341/",
+   "name": "横須賀市三春町6（490万円）",
+   "city": "横須賀市",
+   "price": 490,
+   "new": false,
+   "built": "1974-03",
+   "land": 65.17,
+   "bldg": 49.87,
+   "layout": "3K",
+   "station": "堀ノ内駅 徒歩7分",
+   "sea": 818,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約240m離れている）",
+   "elev": 40,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "県の最大の想定でも区域の外。標高は約40mで、市町の最大の高さ（6m）よりずっと高い",
+   "view": "写真で確認。2階から東京湾",
+   "view_photo": true,
+   "fair": null,
+   "diff": null,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     3,
+     "急傾斜地崩壊危険区域の中（広告に記載）"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約320m"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     2,
+     "1974年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 25,
+   "rank": 25,
+   "card": false
+  },
+  {
+   "nc": "77839873",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_ashigarashimogun/nc_77839873/",
+   "name": "湯河原町宮下",
+   "city": "湯河原町",
+   "price": 1500,
+   "new": false,
+   "built": "1995-03",
+   "land": 214.9,
+   "bldg": 113.91,
+   "layout": "4LDK+S(納戸)",
+   "station": "湯河原駅 徒歩18分",
+   "sea": 1136,
+   "verdict": 0,
+   "other_v": 0,
+   "ken": "区域の外（約710m離れている）",
+   "elev": 29,
+   "elev_sure": false,
+   "nankai_max": 5,
+   "nankai_1m": 27,
+   "kmax": 13.3,
+   "kt": 6,
+   "why": "県の最大の想定でも区域の外。標高は約29mで、市町の最大の高さ（5m）よりずっと高い",
+   "view": "写真で確認。山の間に相模湾",
+   "view_photo": true,
+   "fair": null,
+   "diff": null,
+   "grp": 1,
+   "dis": {
+    "dosha": [
+     0,
+     "土砂災害警戒区域の中（広告に記載）。特別警戒区域もすぐそば"
+    ],
+    "mizu": [
+     7,
+     "洪水の区域まで約90m"
+    ],
+    "yure": [
+     10,
+     "35%"
+    ],
+    "tate": [
+     6,
+     "1995年築"
+    ],
+    "pen": 0
+   },
+   "pts": 23,
+   "rank": 26,
+   "card": false
+  },
+  {
+   "nc": "21747889",
+   "url": "https://suumo.jp/ikkodate/kanagawa/sc_yokosuka/nc_21747889/",
+   "name": "横須賀市東浦賀2（新築）",
+   "city": "横須賀市",
+   "price": 3990,
+   "new": true,
+   "built": "2026-12",
+   "land": 157.47,
+   "bldg": 105.47,
+   "layout": "4LDK",
+   "station": "浦賀駅 徒歩18分",
+   "sea": 216,
+   "verdict": 1,
+   "other_v": 1,
+   "ken": "区域のすぐ外（約100m）",
+   "elev": 43,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "標高が、市町の最大の高さ（6m）より約37m高い",
+   "view": "写真で確認。2階の高さから広く（ドローンの写真の可能性）",
+   "view_photo": true,
+   "fair": 3752,
+   "diff": 0.063,
+   "grp": 2,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約25m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約160m"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     10,
+     "新築"
+    ],
+    "pen": 0
+   },
+   "pts": 38,
+   "rank": 27,
+   "card": false
+  },
+  {
+   "nc": "78933496",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_78933496/",
+   "name": "横須賀市秋谷1（3,380万円）",
+   "city": "横須賀市",
+   "price": 3380,
+   "new": false,
+   "built": "1999-02",
+   "land": 165.35,
+   "bldg": 86.94,
+   "layout": "3LDK",
+   "station": "逗子駅 バス23分停歩7分",
+   "sea": 295,
+   "verdict": 1,
+   "other_v": 1,
+   "ken": "区域のすぐ外（約120m）",
+   "elev": 16,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "標高が、市町の最大の高さ（6m）より約10m高い",
+   "view": "広告の文だけ。「天候により2階から」とある",
+   "view_photo": false,
+   "fair": 2835,
+   "diff": 0.192,
+   "grp": 2,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約60m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約160m"
+    ],
+    "yure": [
+     7,
+     "38%"
+    ],
+    "tate": [
+     6,
+     "1999年築"
+    ],
+    "pen": 0
+   },
+   "pts": 37,
+   "rank": 28,
+   "card": false
+  },
+  {
+   "nc": "22355063",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_22355063/",
+   "name": "横須賀市秋谷（3,980万円）",
+   "city": "横須賀市",
+   "price": 3980,
+   "new": false,
+   "built": "1982-12",
+   "land": 182.33,
+   "bldg": 180.54,
+   "layout": "8LLDDKK+S(納戸)",
+   "station": "逗子・葉山駅 徒歩79分",
+   "sea": 173,
+   "verdict": 2,
+   "other_v": 2,
+   "ken": "印の位置は区域の境目",
+   "elev": 12.2,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "地図の印は低い所にあるが、広告には「山の上」とあり、実際の場所が分からない",
+   "view": "写真で確認。2階のリビングと3階から広く",
+   "view_photo": true,
+   "fair": 3923,
+   "diff": 0.015,
+   "grp": 2,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約80m"
+    ],
+    "mizu": [
+     7,
+     "高潮の区域まで約90m"
+    ],
+    "yure": [
+     7,
+     "35%"
+    ],
+    "tate": [
+     6,
+     "1982年築"
+    ],
+    "pen": 0
+   },
+   "pts": 34,
+   "rank": 29,
+   "card": false
+  },
+  {
+   "nc": "21169377",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_miura/nc_21169377/",
+   "name": "三浦市南下浦町金田",
+   "city": "三浦市",
+   "price": 2480,
+   "new": false,
+   "built": "1978-06",
+   "land": 358.25,
+   "bldg": 100.19,
+   "layout": "5DK",
+   "station": "三浦海岸駅 バス11分停歩4分",
+   "sea": 157,
+   "verdict": 1,
+   "other_v": 2,
+   "ken": "印の位置は区域のすぐ外（約10m）",
+   "elev": 10.5,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 29,
+   "kmax": 24.9,
+   "kt": 7,
+   "why": "標高が、市町の最大の高さ（6m）より約4m高い",
+   "view": "写真で確認。2階から金田湾",
+   "view_photo": true,
+   "fair": 1749,
+   "diff": 0.418,
+   "grp": 2,
+   "dis": {
+    "dosha": [
+     20,
+     "急な斜面の区域まで約190m"
+    ],
+    "mizu": [
+     7,
+     "高潮の区域まで約70m"
+    ],
+    "yure": [
+     4,
+     "50%"
+    ],
+    "tate": [
+     2,
+     "1978年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 33,
+   "rank": 30,
+   "card": false
+  },
+  {
+   "nc": "21248129",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_miura/nc_21248129/",
+   "name": "三浦市白石町",
+   "city": "三浦市",
+   "price": 3680,
+   "new": false,
+   "built": "1956-01",
+   "land": 120.07,
+   "bldg": 56.03,
+   "layout": "1DK",
+   "station": "三崎口駅 バス14分停歩7分",
+   "sea": 197,
+   "verdict": 1,
+   "other_v": 1,
+   "ken": "区域のすぐ外（約45m）",
+   "elev": 23,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 29,
+   "kmax": 24.9,
+   "kt": 7,
+   "why": "標高が、市町の最大の高さ（6m）より約17m高い",
+   "view": "写真で確認。室内から相模湾が広く",
+   "view_photo": true,
+   "fair": null,
+   "diff": null,
+   "grp": 2,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約35m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約150m"
+    ],
+    "yure": [
+     7,
+     "44%"
+    ],
+    "tate": [
+     2,
+     "1956年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 33,
+   "rank": 31,
+   "card": false
+  },
+  {
+   "nc": "21549104",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_21549104/",
+   "name": "横須賀市東浦賀2（1,898万円）",
+   "city": "横須賀市",
+   "price": 1898,
+   "new": false,
+   "built": "1981-03",
+   "land": 160.28,
+   "bldg": 117.56,
+   "layout": "4LDK+2S(納戸)",
+   "station": "浦賀駅 徒歩22分",
+   "sea": 216,
+   "verdict": 1,
+   "other_v": 1,
+   "ken": "区域のすぐ外（約100m）",
+   "elev": 43,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "標高が、市町の最大の高さ（6m）より約37m高い",
+   "view": "写真で確認。2階から屋根の間に少し",
+   "view_photo": true,
+   "fair": 2088,
+   "diff": -0.091,
+   "grp": 2,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約25m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約160m"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     2,
+     "1981年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 30,
+   "rank": 32,
+   "card": false
+  },
+  {
+   "nc": "76881254",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_76881254/",
+   "name": "横須賀市走水1",
+   "city": "横須賀市",
+   "price": 2700,
+   "new": false,
+   "built": "1979-10",
+   "land": 144.82,
+   "bldg": 60.45,
+   "layout": "4K",
+   "station": "浦賀駅 徒歩20分",
+   "sea": 183,
+   "verdict": 1,
+   "other_v": 1,
+   "ken": "区域のすぐ外（約110m）",
+   "elev": 49,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "標高が、市町の最大の高さ（6m）より約43m高い",
+   "view": "写真で確認。屋根ごしに東京湾",
+   "view_photo": true,
+   "fair": 1293,
+   "diff": 1.089,
+   "grp": 2,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約10m"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約140m"
+    ],
+    "yure": [
+     7,
+     "38%"
+    ],
+    "tate": [
+     2,
+     "1979年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 27,
+   "rank": 33,
+   "card": false
+  },
+  {
+   "nc": "76687405",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_76687405/",
+   "name": "横須賀市東浦賀2（1,480万円）",
+   "city": "横須賀市",
+   "price": 1480,
+   "new": false,
+   "built": "1978-10",
+   "land": 188.7,
+   "bldg": 92.73,
+   "layout": "4LDK",
+   "station": "浦賀駅 徒歩22分",
+   "sea": 139,
+   "verdict": 1,
+   "other_v": 1,
+   "ken": "区域のすぐ外（約40m）",
+   "elev": 18.3,
+   "elev_sure": true,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "標高が、市町の最大の高さ（6m）より約12m高い",
+   "view": "写真で確認。2階から浦賀の湾が広く",
+   "view_photo": true,
+   "fair": 1790,
+   "diff": -0.173,
+   "grp": 2,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約5m"
+    ],
+    "mizu": [
+     7,
+     "高潮の区域まで約80m"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     2,
+     "1978年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 27,
+   "rank": 34,
+   "card": false
+  },
+  {
+   "nc": "21209686",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_21209686/",
+   "name": "横須賀市長浦町2",
+   "city": "横須賀市",
+   "price": 680,
+   "new": false,
+   "built": "1983-01",
+   "land": 89.95,
+   "bldg": 71.94,
+   "layout": "3DK",
+   "station": "安針塚駅 徒歩7分",
+   "sea": 367,
+   "verdict": 1,
+   "other_v": 1,
+   "ken": "区域のすぐ外（約70m）",
+   "elev": 22,
+   "elev_sure": true,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "標高が、市町の最大の高さ（6m）より約16m高い",
+   "view": "写真で確認。2階のリビングから長浦の湾",
+   "view_photo": true,
+   "fair": 1524,
+   "diff": -0.554,
+   "grp": 2,
+   "dis": {
+    "dosha": [
+     0,
+     "急傾斜地崩壊危険区域の中（広告に記載）。土砂の特別警戒区域もすぐそば"
+    ],
+    "mizu": [
+     10,
+     "高潮の区域まで約140m"
+    ],
+    "yure": [
+     10,
+     "32%"
+    ],
+    "tate": [
+     6,
+     "1983年築"
+    ],
+    "pen": 0
+   },
+   "pts": 26,
+   "rank": 35,
+   "card": false
+  },
+  {
+   "nc": "21046274",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_21046274/",
+   "name": "横須賀市走水2",
+   "city": "横須賀市",
+   "price": 1500,
+   "new": false,
+   "built": "1955-01",
+   "land": 112.39,
+   "bldg": 94.92,
+   "layout": "4LDK",
+   "station": "馬堀海岸駅 バス9分停歩2分",
+   "sea": 95,
+   "verdict": 1,
+   "other_v": 2,
+   "ken": "印の位置は区域のすぐ外（約25m）",
+   "elev": 18.8,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "標高が、市町の最大の高さ（6m）より約13m高い",
+   "view": "広告の文だけ。「2階から東京湾を望む」とある",
+   "view_photo": false,
+   "fair": 1236,
+   "diff": 0.214,
+   "grp": 2,
+   "dis": {
+    "dosha": [
+     0,
+     "急な斜面の特別警戒区域にかかる（印の位置）"
+    ],
+    "mizu": [
+     7,
+     "高潮の区域まで約70m"
+    ],
+    "yure": [
+     5,
+     "36%。砂地で液状化に注意"
+    ],
+    "tate": [
+     2,
+     "1955年築。古い耐震基準"
+    ],
+    "pen": 0
+   },
+   "pts": 14,
+   "rank": 36,
+   "card": false
+  },
+  {
+   "nc": "22016878",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_22016878/",
+   "name": "横須賀市佐島3（元カフェ）",
+   "city": "横須賀市",
+   "price": 3680,
+   "new": false,
+   "built": "2018-09",
+   "land": 99.43,
+   "bldg": 59.62,
+   "layout": "1LDK",
+   "station": "逗子駅 バス38分停歩3分",
+   "sea": 100,
+   "verdict": 1,
+   "other_v": 3,
+   "ken": "区域の中（0.5〜3m）",
+   "elev": 8.7,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "標高が、市町の最大の高さ（6m）より約3m高い",
+   "view": "写真で確認。2階から正面に",
+   "view_photo": true,
+   "fair": 2320,
+   "diff": 0.587,
+   "grp": 3,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約40m"
+    ],
+    "mizu": [
+     7,
+     "高潮の区域まで約55m"
+    ],
+    "yure": [
+     5,
+     "42%。砂地で液状化に注意"
+    ],
+    "tate": [
+     10,
+     "2018年築"
+    ],
+    "pen": 3
+   },
+   "pts": 33,
+   "rank": 37,
+   "card": false
+  },
+  {
+   "nc": "21787745",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_nakagun/nc_21787745/",
+   "name": "大磯町東町1",
+   "city": "大磯町",
+   "price": 3970,
+   "new": false,
+   "built": "2011-06",
+   "land": 93.3,
+   "bldg": 86.84,
+   "layout": "2LDK",
+   "station": "大磯駅 徒歩10分",
+   "sea": 139,
+   "verdict": 2,
+   "other_v": 3,
+   "ken": "区域の中（0.5〜3m）",
+   "elev": 6,
+   "elev_sure": false,
+   "nankai_max": 4,
+   "nankai_1m": 29,
+   "kmax": 17.1,
+   "kt": 3,
+   "why": "標高と、市町の最大の高さ（4m）との差が2mほどしかない",
+   "view": "写真で確認。屋上から広く",
+   "view_photo": true,
+   "fair": 3018,
+   "diff": 0.315,
+   "grp": 3,
+   "dis": {
+    "dosha": [
+     20,
+     "急な斜面の区域まで約490m"
+    ],
+    "mizu": [
+     0,
+     "高潮の区域の中（0.5m未満）"
+    ],
+    "yure": [
+     5,
+     "49%。砂地で液状化に注意"
+    ],
+    "tate": [
+     10,
+     "2011年築"
+    ],
+    "pen": 3
+   },
+   "pts": 32,
+   "rank": 38,
+   "card": false
+  },
+  {
+   "nc": "21484873",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_miura/nc_21484873/",
+   "name": "三浦市南下浦町菊名",
+   "city": "三浦市",
+   "price": 2280,
+   "new": false,
+   "built": "1995-05",
+   "land": 91.69,
+   "bldg": 89.24,
+   "layout": "3LDK+S(納戸)",
+   "station": "三浦海岸駅 バス8分停歩1分",
+   "sea": 76,
+   "verdict": 2,
+   "other_v": 3,
+   "ken": "区域の中（5〜10m）",
+   "elev": 5.8,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 29,
+   "kmax": 24.9,
+   "kt": 7,
+   "why": "標高が、市町の最大の高さ（6m）とほぼ同じ",
+   "view": "写真で確認。すぐ前の道の向こうが砂浜",
+   "view_photo": true,
+   "fair": 1501,
+   "diff": 0.519,
+   "grp": 3,
+   "dis": {
+    "dosha": [
+     20,
+     "急な斜面の区域まで約120m"
+    ],
+    "mizu": [
+     3,
+     "高潮の区域まで約15m"
+    ],
+    "yure": [
+     5,
+     "47%。砂地で液状化に注意"
+    ],
+    "tate": [
+     6,
+     "1995年築"
+    ],
+    "pen": 10
+   },
+   "pts": 24,
+   "rank": 39,
+   "card": false
+  },
+  {
+   "nc": "78620087",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_ashigarashimogun/nc_78620087/",
+   "name": "真鶴町岩（旅館の建物）",
+   "city": "真鶴町",
+   "price": 3580,
+   "new": false,
+   "built": "1962-12",
+   "land": 311.16,
+   "bldg": 287.59,
+   "layout": "7LDK+S(納戸)",
+   "station": "真鶴駅 バス4分停歩3分",
+   "sea": 129,
+   "verdict": 1,
+   "other_v": 3,
+   "ken": "区域の中（5〜10m）",
+   "elev": 6.7,
+   "elev_sure": false,
+   "nankai_max": 4,
+   "nankai_1m": 26,
+   "kmax": 20.6,
+   "kt": 5,
+   "why": "標高が、市町の最大の高さ（4m）より約3m高い",
+   "view": "写真で確認。目の前が漁港",
+   "view_photo": true,
+   "fair": null,
+   "diff": null,
+   "grp": 3,
+   "dis": {
+    "dosha": [
+     8,
+     "急な斜面の区域まで約30m"
+    ],
+    "mizu": [
+     7,
+     "高潮の区域まで約45m"
+    ],
+    "yure": [
+     7,
+     "41%"
+    ],
+    "tate": [
+     2,
+     "1962年築。古い耐震基準"
+    ],
+    "pen": 10
+   },
+   "pts": 14,
+   "rank": 40,
+   "card": false
+  },
+  {
+   "nc": "22357477",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_yokosuka/nc_22357477/",
+   "name": "横須賀市長井6",
+   "city": "横須賀市",
+   "price": 1480,
+   "new": false,
+   "built": "1996-06",
+   "land": 316.83,
+   "bldg": 72.45,
+   "layout": "3DK",
+   "station": "三崎口駅 バス22分停歩2分",
+   "sea": 113,
+   "verdict": 2,
+   "other_v": 3,
+   "ken": "区域の中（3〜5m）",
+   "elev": 6.5,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "標高と、市町の最大の高さ（6m）との差が2mほどしかない",
+   "view": "写真で確認。2階から屋根の間に",
+   "view_photo": true,
+   "fair": 2274,
+   "diff": -0.349,
+   "grp": 3,
+   "dis": {
+    "dosha": [
+     0,
+     "広告に、敷地の一部が土砂災害特別警戒区域とある"
+    ],
+    "mizu": [
+     7,
+     "高潮の区域まで約80m"
+    ],
+    "yure": [
+     4,
+     "55%"
+    ],
+    "tate": [
+     6,
+     "1996年築"
+    ],
+    "pen": 6
+   },
+   "pts": 11,
+   "rank": 41,
+   "card": false
+  },
+  {
+   "nc": "20783134",
+   "url": "https://suumo.jp/ikkodate/kanagawa/sc_yokosuka/nc_20783134/",
+   "name": "横須賀市長井1（新築）",
+   "city": "横須賀市",
+   "price": 2980,
+   "new": true,
+   "built": "2026-12",
+   "land": 129.67,
+   "bldg": 97.29,
+   "layout": "4LDK",
+   "station": "三浦海岸駅 バス13分停歩2分",
+   "sea": 104,
+   "verdict": 3,
+   "other_v": 3,
+   "ken": "区域の中（5〜10m）",
+   "elev": 1.9,
+   "elev_sure": true,
+   "nankai_max": 6,
+   "nankai_1m": 30,
+   "kmax": 13.2,
+   "kt": 10,
+   "why": "標高が、市町の最大の高さ（6m）より低い。海のすぐそば",
+   "view": "広告の文だけ。「海を望む居室」とある。写真では近くの建物まで",
+   "view_photo": false,
+   "fair": 3311,
+   "diff": -0.1,
+   "grp": 4,
+   "dis": {
+    "dosha": [
+     20,
+     "急な斜面の区域まで約320m"
+    ],
+    "mizu": [
+     0,
+     "高潮の区域の中（0.5〜1m）"
+    ],
+    "yure": [
+     5,
+     "41%。砂地で液状化に注意"
+    ],
+    "tate": [
+     10,
+     "新築"
+    ],
+    "pen": 10
+   },
+   "pts": 25,
+   "rank": 42,
+   "card": false
+  },
+  {
+   "nc": "21016452",
+   "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_miura/nc_21016452/",
+   "name": "三浦市向ケ崎町",
+   "city": "三浦市",
+   "price": 2580,
+   "new": false,
+   "built": "2019-06",
+   "land": 78.69,
+   "bldg": 66.24,
+   "layout": "2DK+S(納戸)",
+   "station": "三崎口駅 バス21分停歩1分",
+   "sea": 39,
+   "verdict": 3,
+   "other_v": 3,
+   "ken": "区域の中（5〜10m）",
+   "elev": 2.5,
+   "elev_sure": false,
+   "nankai_max": 6,
+   "nankai_1m": 29,
+   "kmax": 24.9,
+   "kt": 7,
+   "why": "標高が、市町の最大の高さ（6m）より低い。海のすぐそば",
+   "view": "写真で確認。ルーフバルコニーから漁港",
+   "view_photo": true,
+   "fair": 1530,
+   "diff": 0.686,
+   "grp": 4,
+   "dis": {
+    "dosha": [
+     14,
+     "急な斜面の区域まで約50m"
+    ],
+    "mizu": [
+     3,
+     "高潮の区域まで約15m"
+    ],
+    "yure": [
+     7,
+     "48%"
+    ],
+    "tate": [
+     10,
+     "2019年築"
+    ],
+    "pen": 10
+   },
+   "pts": 24,
+   "rank": 43,
+   "card": false
+  }
+ ]
+}
