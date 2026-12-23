@@ -1,0 +1,92 @@
+"""「海が見える千葉県の家」（umi/index.html）を umi.json から作る。CSS は tools/shisan/mk_shisan.py のものを使う。
+  python3 tools/umi/mk_umi.py                        → 公開用（写真なし。SUUMOへのボタン）
+  python3 tools/umi/mk_umi.py --photos DIR OUT.html  → 手元用（DIR/<番号>/<番号>_0001.jpg を埋め込む。公開しない）
+"""
+import base64, html, json, os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); PUB = os.path.dirname(os.path.dirname(HERE))
+PH = sys.argv[2] if len(sys.argv) > 3 and sys.argv[1] == "--photos" else None
+I = json.load(open(os.path.join(HERE, "umi.json"), encoding="utf-8"))["items"]; e = html.escape; T = 3.305785
+CSS = re.search(r'CSS = """(.*?)"""', open(os.path.join(PUB, "tools", "shisan", "mk_shisan.py"), encoding="utf-8").read(), re.S)[1]
+CSS += """
+.v{display:inline-block;border-radius:6px;padding:2px 8px;font-size:12.5px;font-weight:600;white-space:nowrap}.v0,.v1{background:#e3f1e8;color:#14532d}.v2{background:#fdf0d5;color:#7a4300}.v3{background:#fbe3e0;color:#8f1d14}
+.tally{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.tally div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}.tally b{display:block;font-size:26px;line-height:1.3}.tally small{display:block;line-height:1.6}
+.main{min-width:1000px}.main td,.main th{font-size:13.5px}.fig svg{max-width:640px}.fig svg text{font-size:10.5px!important}.fig .bar{fill:#cfe0f5}.fig .d0,.fig .d1{fill:#1f7a4d}.fig .d2{fill:#c77700}.fig .d3{fill:#c0392b}.fig .nm{fill:var(--ink)}.fig .dot{stroke:#fff;stroke-width:1.5}.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--sub);margin:0 0 8px}.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+@media(max-width:640px){.tally{grid-template-columns:1fr 1fr}}"""
+V = ["◎ 届かない", "○ 届かない見込み", "△ 境目・要確認", "× 届くおそれ"]
+n = [sum(x["verdict"] == k for x in I) for k in range(4)]
+man = lambda v: f"{v:,}万円"; tag = lambda x: f'<span class="v v{x["verdict"]}">{V[x["verdict"]]}</span>'
+ul = lambda a: "<ul>" + "".join(f"<li>{e(s)}</li>" for s in a) + "</ul>"
+el = lambda x: "不明" if x["elev"] is None else f'約{x["elev"]:g}m' + ("" if x["elev_sure"] else "（推定）")
+diff = lambda x: "—" if x["diff"] is None else ("ほぼ同じ" if abs(x["diff"]) < .12 else f'{"+" if x["diff"] > 0 else "−"}{abs(x["diff"])*100:.0f}%')
+age = lambda x: "新築" if x["built"][:7] in ("2026-08", "2026-09") else f'築{2026 - int(x["built"][:4])}年'
+P = sorted((x for x in I if "rank" in x), key=lambda x: x["rank"]); by = {x["nc"]: x for x in I}
+lk = lambda x: f'<a href="#n{x["nc"]}">{e(x["name"])}</a>' if "rank" in x else f'<a href="{x["url"]}" target="_blank" rel="noopener">{e(x["name"])}</a>'
+
+def pic(x):
+    if PH:
+        out = ""
+        for k in x["photo"]:
+            b = base64.b64encode(open(os.path.join(PH, x["nc"], f'{x["nc"]}_{k}.jpg'), "rb").read()).decode()
+            out += f'<img alt="{e(x["name"])}の写真" src="data:image/jpeg;base64,{b}">'
+        return out
+    return f'<a class="photo" href="{x["url"]}" target="_blank" rel="noopener"><b>写真を見る</b><span>SUUMOの広告が開きます</span></a>'
+
+def chart():   # 横棒＝市町の津波の最大の高さ、丸＝家の標高
+    X = lambda v: 168 + min(v, 25) / 25 * 236; h = 21; s = ""; H = 34 + len(I) * h
+    for v in range(0, 26, 5): s += f'<line x1="{X(v):.0f}" x2="{X(v):.0f}" y1="26" y2="{H}" class="g"/><text x="{X(v):.0f}" y="18" text-anchor="middle">{v}m</text>'
+    for i, x in enumerate(I):
+        y = 34 + i * h + h / 2
+        s += f'<text x="161" y="{y+4:.0f}" text-anchor="end" class="nm">{e(x["name"])}</text><rect x="{X(0):.0f}" y="{y-6:.0f}" width="{X(x["nankai_max"])-X(0):.1f}" height="12" rx="3" class="bar"><title>{e(x["city"])}の南海トラフの津波の最大の高さ {x["nankai_max"]}m</title></rect>'
+        if x["elev"] is None: s += f'<text x="{X(x["nankai_max"])+8:.0f}" y="{y+4:.0f}">家の標高は不明</text>'
+        else:
+            over = x["elev"] > 25
+            s += f'<circle cx="{X(x["elev"]):.1f}" cy="{y:.1f}" r="5.5" class="dot d{x["verdict"]}"><title>{e(x["name"])} 標高{el(x)}　{V[x["verdict"]]}</title></circle>'
+            if over: s += f'<text x="{X(25)-12:.0f}" y="{y+4:.0f}" text-anchor="end">{x["elev"]:g}m（図の外）</text>'
+    return f'<svg viewBox="0 0 420 {H+6}" role="img" aria-label="家の標高と、市町ごとの南海トラフの津波の最大の高さの図。数字は下の表と同じ">{s}</svg>'
+
+rows = "".join(f'<tr><td>{tag(x)}</td><th>{lk(x)}<br><span class="note">{e(x["station"]) if x["station"] != "-" else "駅の記載なし"}</span></th><td class="n">{man(x["price"])}</td><td class="n">{age(x)}</td><td class="n">{el(x).replace("（推定）", "<br>（推定）")}</td><td class="n">{x["nankai_max"]}m</td><td>{e(x["why"])}</td><td>{e(x["ken"])}</td><td>{e(x["view"])}</td><td class="n">{diff(x)}</td></tr>' for x in I)
+cards = ""
+for x in P:
+    kv = [("価格", man(x["price"])), ("最寄り駅", x["station"]), ("土地・建物", f'{x["land"]:g}㎡（{x["land"]/T:.1f}坪）・{x["bldg"]:g}㎡（{x["bldg"]/T:.1f}坪）・{x["layout"]}'), ("完成", f'{x["built"][:4]}年{int(x["built"][5:7])}月（{age(x)}）'), ("判定の理由", x["why"]), ("県の最大の想定", x["ken"]), ("津波以外の災害", x["hazard"]),
+          ("津波が来るまでの時間", f'{x["city"]}では、早い所で地震の約{x["nankai_1m"]}分後に高さ1mの津波（南海トラフの場合）'), ("掲載の確認", f'2026年12月23日に掲載中・SUUMOの物件番号 {x["nc"]}')]
+    cards += (f'<section class="card" id="n{x["nc"]}"><h3><span class="rk">{x["rank"]}位</span>{e(re.sub(r"（[0-9,]+万円）", "", x["name"]))}　<span style="white-space:nowrap">{man(x["price"])}</span></h3><div class="two"><div class="pic">{pic(x)}</div><div><p style="margin:0 0 6px">{tag(x)}</p><h4>海の見え方</h4><p style="margin:4px 0">{e(x["view"])}</p><h4>良い点</h4>{ul(x["good"])}</div></div>'
+      f'<div class="split"><div><span>家の標高</span><b>{el(x)}</b><small>{"広告の地図の位置で測った値" if x["elev_sure"] else "場所を写真や町の位置から推定した値"}</small></div><div><span>南海トラフの最大の高さ</span><b>{x["nankai_max"]}m</b><small>{e(x["city"])}の海岸でいちばん高い所</small></div><div><span>相場との差</span><b>{diff(x) if x["diff"] is not None else "比べられない"}</b><small>{f"計算した相場 約{round(x['fair']/10)*10:,}万円（眺めは入れていない）" if x["fair"] else "条件の近い家が少ない"}</small></div></div>'
+      f'<div class="two"><div><h4>気になる点</h4>{ul(x["bad"])}</div><div><h4>買う前に聞くこと</h4>{ul(x["ask"])}</div></div><table class="kv">{"".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a, b in kv)}</table></section>')
+tbl = lambda h, rs: '<div class="scroll"><table class="cmp"><tr>' + "".join(f"<th>{e(c)}</th>" for c in h) + "</tr>" + "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in rs) + "</table></div>"
+CITY = [["館山市", "11m", "約30分", "17.0m"], ["南房総市", "9m", "約32分", "25.2m"], ["鴨川市", "8m", "約40分", "17.1m"], ["一宮町", "7m", "約70分", "10.2m"], ["勝浦市", "6m", "約41分", "16.4m"], ["富津市", "5m", "約35分", "6.9m"], ["山武市", "5m", "約81分", "7.7m"], ["旭市", "5m", "約80分", "16.9m"]]
+EXCL = [["南房総市千倉町瀬戸", "680万円", "海が見える平屋だが、人に貸している家で、すぐには住めない"],
+ ["勝浦市守谷（新築）", "3,790万円", "海まで徒歩3分だが、海が見えるとは書かれていない"],
+ ["鋸南町保田", "1,580万円", "海まで徒歩1分だが、写真のバルコニーから見えるのは住宅地"],
+ ["大網白里市北今泉", "2,990万円", "「海を望む」とあるが、写真に海が写っていない。海から約600m離れた低い土地"],
+ ["木更津市千束台1丁目", "3,790万円", "「東京湾を見下ろす丘陵地」は町の説明で、家から海が見えるとは書かれていない。津波の区域からは約1km離れている（中古7件のページに掲載中の家）"],
+ ["富津市金谷（3,500万円・1989年築）", "3,500万円", "眺望良好とあるが山の眺め。写真ではアパートの造り"]]
+a, b, c = by["21516007"], by["22462961"], by["22177186"]; al = lambda x: f'<a href="#n{x["nc"]}">{e(x["name"])}</a>'
+photo_n = sum(x["view_photo"] for x in I); kn = {k: sum(x["ken_kind"] == k for x in I) for k in "omi"}
+out = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>海が見える千葉県の家（4,000万円以下）と南海トラフの津波</title><style>{CSS}</style></head><body>
+<header><p class="note"><a href="../index.html">← トップに戻る</a></p><nav class="tabs"><a href="../hikaku.html">吉永が見た目でピックアップした家<span>木更津・袖ケ浦・富津の中古7件</span></a><a href="../shisan/">Claude Codeがリサーチした家<span>千葉県全体から選んだ20件（価格帯ごとに10件）</span></a><a class="on" aria-current="page" href="./">海が見える家と津波<span>4,000万円以下の25軒を判定</span></a></nav>
+<h1>海が見える千葉県の家（4,000万円以下）<br>南海トラフの津波は届くか</h1><p>SUUMOに2026年12月23日時点で載っている4,000万円以下の一戸建てから、広告に「海が見える」とある25軒を選び、津波が届くかを1軒ずつ調べました。判定は、国と県の公表資料からの見立て（仮説）です。</p></header><main>
+<div class="ans"><p><b>25軒のうち{n[0]+n[1]}軒は、南海トラフの津波が届かない見込みです。</b>{n[3]}軒は届くおそれがあり、残りの{n[2]}軒は境目か、場所の確認が必要です。</p>
+<p>全体のおすすめは{al(a)}（{man(a["price"])}）です。海が広く見え、標高は約14mで、市内の最大の津波（9m）より高い場所です。ただし<b>県の最大の想定では浸水する区域</b>で、値段も相場の計算より大幅に高めです。</p>
+<p>津波だけで選ぶなら{al(b)}（{man(b["price"])}・標高約90m）です。ただし<b>建築確認の申請どおりに建てていないため、ローンが使えません</b>。</p>
+<p>弱点のない家は1軒もありませんでした。津波に強い高台の家は、土砂災害の区域や建物の古さに問題を抱えていることが多いです。</p></div>
+<h2>南海トラフの津波の集計</h2><div class="tally">
+<div><span class="v v0">◎ 届かない</span><b>{n[0]}軒</b><small>県の最大の想定でも、津波の区域の外</small></div><div><span class="v v1">○ 届かない見込み</span><b>{n[1]}軒</b><small>国の浸水図の外で、標高も市の最大の高さより2m以上高い</small></div>
+<div><span class="v v2">△ 境目・要確認</span><b>{n[2]}軒</b><small>標高に余裕がない、または正確な場所が分からない</small></div><div><span class="v v3">× 届くおそれ</span><b>{n[3]}軒</b><small>国の浸水図の中か端、または海のすぐそばの低い土地</small></div></div>
+<p><b>南海トラフで届かなくても、安心とは限りません。</b>千葉県では、相模トラフなど近くの地震のほうが高い津波になります。県の最大の想定（千年に一度か、それより少ない規模）で見ると、25軒のうち{kn["i"]}軒が浸水する区域の中か境目です。確実に外と言えるのは{kn["o"]}軒だけで、{kn["m"]}軒は区域のすぐ外か、場所の確認が必要です。</p>
+<h2>家の標高と、津波の高さ</h2><div class="fig"><p class="key"><span><i style="background:#cfe0f5;border-radius:3px"></i>市町の海岸での最大の高さ（南海トラフ）</span><span><i style="background:#1f7a4d"></i>届かない・届かない見込み</span><span><i style="background:#c77700"></i>境目・要確認</span><span><i style="background:#c0392b"></i>届くおそれ</span></p>{chart()}<p class="note">丸が家の標高です。丸が水色の棒より右にあるほど余裕があります。津波は陸をかけ上がるので、棒の先より少し高い所まで届くことがあります。</p></div>
+<h2>25軒の一覧</h2><div class="scroll"><table class="main"><tr><th>判定</th><th>物件</th><th>価格</th><th>築年</th><th>標高</th><th>市町の<br>最大の高さ</th><th>判定の理由</th><th>県の最大の想定</th><th>海の見え方</th><th>相場との差</th></tr>{rows}</table></div>
+<p class="note">海が写真で確かめられたのは{photo_n}軒で、残りの{len(I)-photo_n}軒は広告の文だけです。「相場との差」は眺めの価値を入れない計算で、海沿いでは誤差が大きく（地域により12〜47%）、参考程度の数字です。「—」は、条件が特殊で比べられない家です。</p>
+<h2>おすすめ順の10軒</h2><p>津波の届きにくさ、海の見え方、建物の状態、値段を見て並べました。×の家と、海が写真で確かめられない家は入れていません。</p>{cards}
+<h2>市町ごとの津波の想定</h2>{tbl(["市町", "南海トラフの最大の高さ", "高さ1mの津波が来るまで", "県の最大の想定での高さ"], CITY)}
+<p class="note">高さは満潮のときの海岸での値です。時間は、その市町でいちばん早い所の値です。県の最大の想定では、地震の数分後から海面が動き始める所があります。</p>
+<h2>候補から外した家</h2>{tbl(["物件", "価格", "外した理由"], EXCL)}
+<h2>調べ方</h2><ul><li><b>家の探し方</b>：銚子から富津までの海沿いの18市町にある662件の広告を読み、県全体も「海が見える」「オーシャンビュー」などの言葉で検索した。宣伝文だけの広告・土地・同じ家の重複を除き、25軒にした。</li>
+<li><b>南海トラフの判定</b>：国（内閣府）が2025年3月に公表した浸水図（基本の5ケース分）を、海岸線を合わせて地図に重ね、家の位置と比べた。さらに、家の標高と、全11ケースでの市町の最大の高さを比べた。</li>
+<li><b>県の想定</b>：千葉県が2018年に公表した津波浸水想定の区域を、重ねるハザードマップで調べた。</li><li><b>標高</b>：国土地理院の標高データ。</li></ul>
+<h2>この資料の限界</h2><ul><li>SUUMOの地図の印は、町の中心に置かれていることが多い。「推定」と書いた標高は、実際の敷地と数mちがうことがある。</li>
+<li>国の浸水図は30万分の1と粗く、重ねたときのずれは70m前後ある。最大の高さになるケースの一部は浸水図が公表されておらず、図では市町によって最大1mほど低い津波で見ている。</li>
+<li>家が無事でも、海沿いの道が浸水して孤立することがある。逃げる道は、現地で歩いて確かめてほしい。</li><li>買う前に、正確な住所で市役所の津波ハザードマップを確かめてほしい。この資料は、問い合わせる順番を決めるためのもの。</li></ul>
+<h2>出典</h2><ul><li>物件の情報：SUUMO（2026年12月23日に確認）</li><li><a href="https://www.bousai.go.jp/jishin/nankai/kento_wg/index.html">内閣府「南海トラフ巨大地震モデル・被害想定手法検討会」</a>（<a href="https://www.bousai.go.jp/jishin/nankai/kento_wg/pdf/ichiran.pdf">市町村別一覧表</a>、<a href="https://www.bousai.go.jp/jishin/nankai/kento_wg/pdf/shinsui_01.pdf">浸水図</a>）</li><li>千葉県「津波浸水想定」（2018年11月）</li><li><a href="https://disaportal.gsi.go.jp/">重ねるハザードマップ</a>・<a href="https://maps.gsi.go.jp/">地理院地図</a>（国土地理院）</li><li><a href="https://nlftp.mlit.go.jp/ksj/">国土数値情報</a>（地価公示・都道府県地価調査、2026年）</li></ul>
+<p class="note">{"手元用のページです。写真はSUUMOの広告のものなので、公開しないでください。" if PH else "広告の写真は他の会社の著作物なので転載せず、SUUMOへのリンクにしています。"}</p></main></body></html>"""
+dst = sys.argv[3] if PH else os.path.join(PUB, "umi", "index.html")
+os.makedirs(os.path.dirname(os.path.abspath(dst)), exist_ok=True); open(dst, "w", encoding="utf-8").write(out); print(dst)
